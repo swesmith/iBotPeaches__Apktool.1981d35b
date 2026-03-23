@@ -80,10 +80,9 @@ public class ResReference extends ResItem implements ResXmlEncodable, ValuesXmlS
 
     public ResEntrySpec resolve() throws AndrolibException {
         if (mPackage != null && mId != ResId.NULL) {
-            try {
+        
                 return mPackage.getTable().getEntrySpec(mId);
-            } catch (UndefinedResObjectException ignored) {
-            }
+        
         }
 
         return null;
