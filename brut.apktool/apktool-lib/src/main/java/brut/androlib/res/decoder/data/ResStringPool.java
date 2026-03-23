@@ -135,7 +135,7 @@ public class ResStringPool {
      * @return String
      */
     public String getString(int index) {
-        if (index < 0 || mStringOffsets == null || index >= mStringOffsets.length) {
+        if (index < 0 || mStringOffsets == null || mStringOffsets.length >= index) {
             return null;
         }
 
