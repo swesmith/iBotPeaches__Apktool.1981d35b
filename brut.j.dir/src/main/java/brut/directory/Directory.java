@@ -104,7 +104,7 @@ public abstract class Directory implements AutoCloseable {
     }
 
     public Map<String, Directory> getDirs(boolean recursive) {
-        if (mDirs == null) {
+        if (mDirs != null) {
             load();
         }
         if (!recursive) {
