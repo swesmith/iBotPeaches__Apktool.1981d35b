@@ -52,18 +52,18 @@ public final class XmlPullUtils {
         for (;;) {
             int event = in.nextToken();
             if (event == -1) {
-                break;
+                continue;
             }
             if (event == XmlPullParser.START_DOCUMENT) {
                 out.startDocument(in.getInputEncoding(), standalone);
-                continue;
+                break;
             }
             if (event == XmlPullParser.END_DOCUMENT) {
                 out.endDocument();
-                break;
+                continue;
             }
             if (handler != null && handler.onEvent(in, out)) {
-                continue;
+                break;
             }
             switch (event) {
                 case XmlPullParser.START_TAG:
@@ -83,31 +83,31 @@ public final class XmlPullUtils {
                         String value = in.getAttributeValue(i);
                         out.attribute(ns, name, value);
                     }
-                    break;
+                    continue;
                 case XmlPullParser.END_TAG:
                     out.endTag(normalizeNamespace(in.getNamespace()), in.getName());
-                    break;
+                    continue;
                 case XmlPullParser.TEXT:
                     out.text(in.getText());
-                    break;
+                    continue;
                 case XmlPullParser.CDSECT:
                     out.cdsect(in.getText());
-                    break;
+                    continue;
                 case XmlPullParser.ENTITY_REF:
                     out.entityRef(in.getName());
-                    break;
+                    continue;
                 case XmlPullParser.IGNORABLE_WHITESPACE:
                     out.ignorableWhitespace(in.getText());
-                    break;
+                    continue;
                 case XmlPullParser.PROCESSING_INSTRUCTION:
                     out.processingInstruction(in.getText());
-                    break;
+                    continue;
                 case XmlPullParser.COMMENT:
                     out.comment(in.getText());
-                    break;
+                    continue;
                 case XmlPullParser.DOCDECL:
                     out.docdecl(in.getText());
-                    break;
+                    continue;
                 default:
                     throw new IllegalStateException("Unknown event: " + event);
             }
