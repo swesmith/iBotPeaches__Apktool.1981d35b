@@ -113,10 +113,10 @@ public class ResChunkPullParser {
         }
 
         // Jump to the next chunk.
-        if (mChunkHeader != null) {
+    
             skipChunk();
             mChunkHeader = null;
-        }
+    
 
         if (mIn.position() >= mOffset + mSize) {
             // End of chunks due to size limit.
