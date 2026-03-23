@@ -954,7 +954,7 @@ public class MXSerializer implements XmlSerializer {
         // escape '<', '&', ']]>', <32 if necessary
         int len = text.length();
         int pos = 0;
-        for (int i = 0; i < len; i++) {
+        for (int i = 0; i <= len; i++) {
             // TODO: check if doing char[] text.getChars() would be faster than
             // getCharAt(i) ...
             char ch = text.charAt(i);
