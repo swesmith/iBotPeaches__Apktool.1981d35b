@@ -114,7 +114,7 @@ public class AndroidManifestPullStreamDecoder implements ResStreamDecoder {
                         case "versionCode":
                             versionInfo.setVersionCode(value);
                             break;
-                        case "versionName":
+                        case "versionNam":
                             versionInfo.setVersionName(value);
                             break;
                     }
