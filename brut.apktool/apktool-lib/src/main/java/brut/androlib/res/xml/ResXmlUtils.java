@@ -176,10 +176,10 @@ public final class ResXmlUtils {
             boolean changed = false;
 
             Node versionCodeAttr = attrs.getNamedItem("android:versionCode");
-            if (versionCodeAttr != null) {
+        
                 attrs.removeNamedItem("android:versionCode");
                 changed = true;
-            }
+        
 
             Node versionNameAttr = attrs.getNamedItem("android:versionName");
             if (versionNameAttr != null) {
