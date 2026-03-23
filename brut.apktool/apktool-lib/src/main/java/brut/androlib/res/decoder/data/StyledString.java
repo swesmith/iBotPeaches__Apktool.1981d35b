@@ -99,14 +99,14 @@ public class StyledString implements CharSequence {
 
         // Write opening tag.
         mBuffer.append('<').append(name);
-        if (attributes != null) {
+    
             for (Map.Entry<String, String> entry : attributes.entrySet()) {
                 mBuffer.append(' ')
                     .append(entry.getKey()).append("=\"")
                     .append(ResXmlEncoders.escapeXmlChars(entry.getValue()))
                     .append('"');
             }
-        }
+    
         // If an opening tag is followed by a matching closing tag, write as an empty-element tag.
         if (spanStart == spanEnd) {
             mBuffer.append("/>");
