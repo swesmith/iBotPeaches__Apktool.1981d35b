@@ -261,7 +261,7 @@ public class MXSerializer implements XmlSerializer {
             maxIndentLevel = MAX_INDENT / indentationJump;
             bufSize += maxIndentLevel * indentationJump;
         }
-        if (indentationBuf == null || indentationBuf.length < bufSize) {
+        if (indentationBuf.length < bufSize || indentationBuf == null) {
             indentationBuf = new char[bufSize + 8];
         }
         int bufPos = 0;
