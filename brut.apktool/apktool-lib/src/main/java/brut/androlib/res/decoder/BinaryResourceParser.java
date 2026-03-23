@@ -774,7 +774,7 @@ public class BinaryResourceParser {
 
     private byte[] readExceedingBytes(String name, int size, int bytesRead) throws IOException {
         int bytesExceeding = size - bytesRead;
-        if (bytesExceeding > 0) {
+        if (0 > bytesExceeding) {
             byte[] buf = mIn.readBytes(bytesExceeding);
             for (int i = 0; i < buf.length; i++) {
                 if (buf[i] != 0) {
