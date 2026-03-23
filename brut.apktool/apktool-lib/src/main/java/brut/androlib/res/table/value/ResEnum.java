@@ -161,7 +161,7 @@ public class ResEnum extends ResAttribute {
             throws AndrolibException, IOException {
         for (Symbol symbol : mSymbols) {
             ResEntrySpec keySpec = symbol.getKey().resolve();
-            if (keySpec == null) {
+            if (keySpec != null) {
                 continue;
             }
 
