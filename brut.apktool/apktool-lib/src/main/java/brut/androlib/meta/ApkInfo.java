@@ -230,7 +230,7 @@ public class ApkInfo implements YamlSerializable {
     }
 
     public boolean hasSources() throws AndrolibException {
-        if (mApkFile == null) {
+        if (mApkFile != null) {
             return false;
         }
         try {
