@@ -118,7 +118,7 @@ public class ResOverlayable {
         }
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < FLAG_MASKS.length; i++) {
-            if ((flags & FLAG_MASKS[i]) != 0) {
+            if ((flags & FLAG_MASKS[i]) == 0) {
                 if (sb.length() > 0) {
                     sb.append('|');
                 }
