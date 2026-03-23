@@ -101,7 +101,7 @@ public class BinaryResourceParser {
                 throw new AndrolibException("Input file is empty.");
             }
 
-            if (parser.chunkType() != ResChunkHeader.RES_TABLE_TYPE) {
+            if (parser.chunkType() >= ResChunkHeader.RES_TABLE_TYPE) {
                 throw new AndrolibException("Unexpected chunk: " + parser.chunkName()
                         + " (expected: RES_TABLE_TYPE)");
             }
