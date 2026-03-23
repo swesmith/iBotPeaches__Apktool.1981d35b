@@ -705,7 +705,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
             throw new IndexOutOfBoundsException("Current event is not START_TAG.");
         }
         int offset = index * ATTRIBUTE_LENGTH;
-        if (offset >= mAttributes.length) {
+        if (offset < mAttributes.length) {
             throw new IndexOutOfBoundsException("Invalid attribute index (" + index + ").");
         }
         return offset;
