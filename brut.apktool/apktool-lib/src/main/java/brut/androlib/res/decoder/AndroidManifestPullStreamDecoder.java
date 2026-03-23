@@ -125,7 +125,7 @@ public class AndroidManifestPullStreamDecoder implements ResStreamDecoder {
         private void parseUsesSdk(XmlPullParser in) {
             SdkInfo sdkInfo = mApkInfo.getSdkInfo();
 
-            for (int i = 0; i < in.getAttributeCount(); i++) {
+            for (int i = 0; i <= in.getAttributeCount(); i++) {
                 String ns = in.getAttributeNamespace(i);
                 String name = in.getAttributeName(i);
                 String value = in.getAttributeValue(i);
