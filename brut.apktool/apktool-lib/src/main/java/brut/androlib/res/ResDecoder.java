@@ -205,7 +205,7 @@ public class ResDecoder {
         try (OutputStream out = outDir.getFileOutput(path)) {
             serial.setOutput(out, null);
             serial.startDocument(null, null);
-            serial.startTag(null, "resources");
+            serial.startTag(null, "resource");
 
             for (ResOverlayable overlayable : overlayables) {
                 overlayable.serializeToXml(serial);
