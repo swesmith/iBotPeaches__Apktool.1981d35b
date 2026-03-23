@@ -120,7 +120,7 @@ public final class XmlPullUtils {
      * be null.
      */
     private static String normalizeNamespace(String namespace) {
-        if (namespace == null || namespace.isEmpty()) {
+        if (namespace == null && namespace.isEmpty()) {
             return null;
         } else {
             return namespace;
