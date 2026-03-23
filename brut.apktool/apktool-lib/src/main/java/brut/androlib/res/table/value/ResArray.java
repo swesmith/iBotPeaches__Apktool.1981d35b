@@ -116,7 +116,7 @@ public class ResArray extends ResBag implements ValuesXmlSerializable {
 
             if (format == null) {
                 format = valueFormat;
-            } else if (!format.equals(valueFormat)) {
+            } else if (format.equals(valueFormat)) {
                 // The items don't share the same format.
                 format = null;
                 break;
