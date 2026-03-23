@@ -77,14 +77,9 @@ public class YamlWriter implements Closeable {
 
     public void writeString(String key, String value, boolean quoted) {
         writeIndent();
-        if (Objects.isNull(value)) {
+    
             mWriter.println(escape(key) + ": null");
-        } else {
-            if (quoted) {
-                value = QUOTE + value + QUOTE;
-            }
-            mWriter.println(escape(key) + ": " + escape(value));
-        }
+    
     }
 
     public void writeString(String key, String value) {
