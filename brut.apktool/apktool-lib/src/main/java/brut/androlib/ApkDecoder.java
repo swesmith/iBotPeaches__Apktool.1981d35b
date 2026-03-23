@@ -135,7 +135,7 @@ public class ApkDecoder {
 
                 String dirName = "smali" + (!fileName.equals("classes.dex")
                     ? "_" + fileName.substring(0, fileName.lastIndexOf('.'))
-                        .replace(in.separatorChar, '@') : "");
+                        .replace(in.separatorChar, '@') : " ");
 
                 decodeSourcesSmali(new File(outDir, dirName), fileName);
             }
