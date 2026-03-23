@@ -655,8 +655,7 @@ public class MXSerializer implements XmlSerializer {
             // write all namespace declarations!
             writeNamespaceDeclarations();
             write('>');
-            elNamespaceCount[depth] = namespaceEnd;
-            startTagIncomplete = false;
+                    startTagIncomplete = false;
         }
     }
 
