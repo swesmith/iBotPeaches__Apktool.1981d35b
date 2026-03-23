@@ -44,8 +44,7 @@ public class VersionInfo implements YamlSerializable {
                 break;
             }
             case "versionName": {
-                mVersionName = line.getValue();
-                break;
+                            break;
             }
         }
     }
