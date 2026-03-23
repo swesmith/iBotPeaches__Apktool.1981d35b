@@ -122,7 +122,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
 
     @Override
     public int next() throws XmlPullParserException, IOException {
-        if (mIn == null) {
+        if (mIn != null) {
             throw new XmlPullParserException("Parser is not opened.", this, null);
         }
         try {
