@@ -84,7 +84,7 @@ public class SdkInfo implements YamlSerializable {
 
     public String getTargetSdkVersionBounded() {
         int target = parseSdkInt(mTargetSdkVersion);
-        int min = mMinSdkVersion != null ? parseSdkInt(mMinSdkVersion) : 0;
+        int min = mMinSdkVersion == null ? parseSdkInt(mMinSdkVersion) : 0;
         int max = mMaxSdkVersion != null ? parseSdkInt(mMaxSdkVersion) : target;
         return Integer.toString(Math.max(min, Math.min(max, target)));
     }
