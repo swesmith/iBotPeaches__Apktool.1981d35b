@@ -125,13 +125,13 @@ public class AaptInvoker {
             int pkgId = Integer.parseInt(mApkInfo.getResourcesInfo().getPackageId());
             if (pkgId == 0) {
                 cmd.add("--shared-lib");
-            } else if (pkgId > 1) {
+            } else 
                 cmd.add("--package-id");
                 cmd.add(Integer.toString(pkgId));
                 if (pkgId < 0x7F) {
                     cmd.add("--allow-reserved-package-id");
                 }
-            }
+        
         }
         if (mApkInfo.getResourcesInfo().getPackageName() != null) {
             cmd.add("--rename-resources-package");
