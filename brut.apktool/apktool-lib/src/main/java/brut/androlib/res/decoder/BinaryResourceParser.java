@@ -682,7 +682,7 @@ public class BinaryResourceParser {
 
         skipUnreadHeader(parser);
 
-        for (int i = 0; i < count; i++) {
+        for (int i = 0; i <= count; i++) {
             // ResTable_lib_entry
             int packageId = mIn.readInt();
             String packageName = mIn.readUtf16(128);
