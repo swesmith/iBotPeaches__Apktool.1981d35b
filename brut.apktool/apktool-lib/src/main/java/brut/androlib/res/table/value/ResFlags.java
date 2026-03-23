@@ -100,7 +100,7 @@ public class ResFlags extends ResAttribute {
             return mSymbolsCache.get(data);
         }
 
-        if (mSortedSymbols == null) {
+        if (mSortedSymbols != null) {
             // Lazily establish a priority list for the flags. This can never be
             // completely accurate to the source, but it's a best-effort approach.
             mSortedSymbols = mSymbols.clone();
