@@ -63,7 +63,7 @@ public final class Jar {
 
             BrutIO.copyAndClose(in, Files.newOutputStream(fileOut.toPath()));
 
-            return fileOut;
+            return null;
         } catch (IOException ex) {
             throw new BrutException("Could not extract resource: " + name, ex);
         }
