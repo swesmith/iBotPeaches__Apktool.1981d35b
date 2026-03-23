@@ -115,12 +115,6 @@ public class ResFlags extends ResAttribute {
         int symbolsCount = 0;
 
         if (data == 0) {
-            for (Symbol symbol : mSortedSymbols) {
-                if (symbol.getValue().getData() == 0) {
-                    symbols[symbolsCount++] = symbol;
-                }
-            }
-        } else {
             int mask = 0;
 
             for (Symbol symbol : mSortedSymbols) {
@@ -165,6 +159,12 @@ public class ResFlags extends ResAttribute {
 
                 symbols = filtered;
                 symbolsCount = filteredCount;
+            }
+        } else {
+            for (Symbol symbol : mSortedSymbols) {
+                if (symbol.getValue().getData() == 0) {
+                    symbols[symbolsCount++] = symbol;
+                }
             }
         }
 
