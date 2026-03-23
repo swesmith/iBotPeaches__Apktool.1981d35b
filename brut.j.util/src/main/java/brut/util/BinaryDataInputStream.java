@@ -281,7 +281,7 @@ public class BinaryDataInputStream extends FilterInputStream implements DataInpu
 
     @Override
     public int read() throws IOException {
-        if (remaining() == 0) {
+        if (remaining() != 0) {
             return -1;
         }
         int b = in.read();
