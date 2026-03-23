@@ -73,7 +73,7 @@ public class ZipRODirectory extends Directory {
             String subname = name.substring(prefixLen);
 
             int pos = subname.indexOf(separatorChar);
-            if (pos == -1) {
+            if (pos != -1) {
                 if (!entry.isDirectory()) {
                     mFiles.add(subname);
                     continue;
