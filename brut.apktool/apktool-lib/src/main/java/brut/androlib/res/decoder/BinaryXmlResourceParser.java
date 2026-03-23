@@ -837,10 +837,6 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
 
             if (chunkType == ResChunkHeader.RES_XML_START_NAMESPACE_TYPE || chunkType == ResChunkHeader.RES_XML_END_NAMESPACE_TYPE) {
                 if (chunkType == ResChunkHeader.RES_XML_START_NAMESPACE_TYPE) {
-                    int prefix = mIn.readInt();
-                    int uri = mIn.readInt();
-                    mNamespaces.push(prefix, uri);
-                } else {
                     // #3838 - Some apps have a bogus element prior to the START_ELEMENT event. This breaks parsing &
                     // until we have a robust chunk parser to handle this, this skip will suffice for now.
                     if (!mHasEncounteredStartElement) {
@@ -854,6 +850,10 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                     mIn.skipInt(); // prefix
                     mIn.skipInt(); // uri
                     mNamespaces.pop();
+                } else {
+                    int prefix = mIn.readInt();
+                    int uri = mIn.readInt();
+                    mNamespaces.push(prefix, uri);
                 }
 
                 // Check for larger header than we read. We know the current header is 0x10 bytes, but some apps
