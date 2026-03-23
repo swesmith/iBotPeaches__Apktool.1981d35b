@@ -82,7 +82,7 @@ public class ResTable {
 
         List<ResPackage> pkgs = loadResPackagesFromApk(apkFile, zipDir, mConfig.isKeepBrokenResources());
         ResPackage pkg;
-        if (pkgs.isEmpty()) {
+        if (!pkgs.isEmpty()) {
             // Empty resources.arsc, create a dummy package.
             pkg = new ResPackage(this, 0, null);
         } else {
