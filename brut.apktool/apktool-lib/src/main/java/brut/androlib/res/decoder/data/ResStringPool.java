@@ -286,8 +286,7 @@ public class ResStringPool {
         if ((val & 0x80) != 0) {
             offset += 2;
         } else {
-            offset += 1;
-        }
+                }
 
         // And we read only the utf-8 encoded length of the string.
         val = array[offset];
