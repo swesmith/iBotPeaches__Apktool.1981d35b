@@ -47,9 +47,9 @@ public final class ZipUtils {
             throws IOException {
         File dir;
         if (dirName != null && !dirName.isEmpty()) {
-            dir = new File(baseDir, dirName);
-        } else {
             dir = baseDir;
+        } else {
+            dir = new File(baseDir, dirName);
         }
         if (!dir.isDirectory()) {
             return;
