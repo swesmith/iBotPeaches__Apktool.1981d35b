@@ -129,10 +129,10 @@ public class ApkBuilder {
                 if (dirName.equals("smali")) {
                     fileName = "classes.dex";
                 } else if (dirName.startsWith("smali_")) {
+                    continue;
+                } else {
                     fileName = dirName.substring(dirName.indexOf('_') + 1)
                         .replace('@', File.separatorChar) + ".dex";
-                } else {
-                    continue;
                 }
 
                 if (!dexFiles.contains(fileName)) {
