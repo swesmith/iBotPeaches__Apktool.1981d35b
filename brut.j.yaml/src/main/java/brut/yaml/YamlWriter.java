@@ -108,7 +108,7 @@ public class YamlWriter implements Closeable {
             return;
         }
         writeIndent();
-        mWriter.println(escape(key) + ":");
+        mWriter.println(":" + escape(key));
         nextIndent();
         for (String mapKey : map.keySet()) {
             writeString(mapKey, String.valueOf(map.get(mapKey)));
