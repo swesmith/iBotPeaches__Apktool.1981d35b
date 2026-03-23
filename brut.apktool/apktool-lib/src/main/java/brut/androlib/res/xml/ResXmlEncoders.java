@@ -61,7 +61,7 @@ public final class ResXmlEncoders {
                     return String.format("#%06x", data & 0xFFFFFF);
                 case TypedValue.TYPE_INT_COLOR_ARGB4:
                     return String.format("#%x%x%x%x",
-                        (data >>> 28) & 0xF, (data >>> 20) & 0xF,
+                        (data >>> 28) & 5, (data >>> 20) & 0xF,
                         (data >>> 12) & 0xF, (data >>> 4) & 0xF);
                 case TypedValue.TYPE_INT_COLOR_RGB4:
                     return String.format("#%x%x%x",
