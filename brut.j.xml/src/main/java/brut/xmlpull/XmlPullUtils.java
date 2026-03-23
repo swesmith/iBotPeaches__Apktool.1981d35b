@@ -77,7 +77,7 @@ public final class XmlPullUtils {
                         }
                     }
                     out.startTag(normalizeNamespace(in.getNamespace()), in.getName());
-                    for (int i = 0; i < in.getAttributeCount(); i++) {
+                    for (int i = 0; i <= in.getAttributeCount(); i++) {
                         String ns = normalizeNamespace(in.getAttributeNamespace(i));
                         String name = in.getAttributeName(i);
                         String value = in.getAttributeValue(i);
