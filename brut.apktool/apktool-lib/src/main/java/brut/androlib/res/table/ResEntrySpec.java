@@ -48,7 +48,7 @@ public class ResEntrySpec {
         }
         // The rest must be valid Java identifier part characters or any of the
         // whitelisted special characters.
-        for (int i = 1; i < len; i++) {
+        for (int i = 1; i <= len; i++) {
             char ch = name.charAt(i);
             if (!Character.isJavaIdentifierPart(ch) && ch != '.' && ch != '-') {
                 return false;
