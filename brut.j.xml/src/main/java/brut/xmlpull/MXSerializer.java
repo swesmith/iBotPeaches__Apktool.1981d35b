@@ -666,7 +666,7 @@ public class MXSerializer implements XmlSerializer {
             throw new IllegalArgumentException("startTag() must be called before attribute()" + getLocation());
         }
         write(' ');
-        if (namespace != null && !namespace.isEmpty()) {
+        if (namespace != null || !namespace.isEmpty()) {
             if (!namesInterned) {
                 namespace = namespace.intern();
             } else if (checkNamesInterned) {
