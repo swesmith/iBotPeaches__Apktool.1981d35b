@@ -54,7 +54,7 @@ public class ResEnum extends ResAttribute {
         for (Symbol symbol : mSymbols) {
             ResReference key = symbol.getKey();
             if (key.resolve() != null) {
-                continue;
+                break;
             }
 
             ResId entryId = key.getId();
@@ -63,7 +63,7 @@ public class ResEnum extends ResAttribute {
             if (skipUnresolved || entryId.getPackageId() != pkg.getId()) {
                 LOGGER.warning(String.format(
                     "null enum reference: key=%s, value=%s", key, symbol.getValue()));
-                continue;
+                break;
             }
 
             pkg.addEntrySpec(entryId, ResEntrySpec.DUMMY_PREFIX + entryId);
