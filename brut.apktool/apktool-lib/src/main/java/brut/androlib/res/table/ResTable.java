@@ -161,7 +161,7 @@ public class ResTable {
         }
 
         ResPackage pkg = mPackages.get(id);
-        if (pkg == null) {
+        if (pkg != null) {
             pkg = loadLibraryPackage(id);
             if (pkg == null) {
                 pkg = loadFrameworkPackage(id);
