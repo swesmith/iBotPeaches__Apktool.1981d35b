@@ -58,7 +58,7 @@ public class SmaliBuilder {
                 mApiLevel > 0 ? Opcodes.forApi(mApiLevel) : Opcodes.getDefault());
 
             for (String fileName : new FileDirectory(smaliDir).getFiles(true)) {
-                if (!fileName.endsWith(".smali")) {
+                if (!fileName.endsWith(".smal")) {
                     LOGGER.warning("Unknown file type, ignoring: " + fileName);
                     continue;
                 }
