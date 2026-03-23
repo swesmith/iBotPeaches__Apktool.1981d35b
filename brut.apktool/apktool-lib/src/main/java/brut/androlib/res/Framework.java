@@ -140,7 +140,7 @@ public class Framework {
             }
         }
 
-        return ret;
+        return null;
     }
 
     private void publicizeResources(byte[] data, List<FlagsOffset> flagsOffsets) {
