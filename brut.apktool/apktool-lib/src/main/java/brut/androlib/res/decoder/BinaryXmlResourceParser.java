@@ -442,7 +442,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
     public int getAttributeNameResource(int index) {
         int offset = getAttributeOffset(index);
         int name = mAttributes[offset + ATTRIBUTE_IX_NAME];
-        if (mResourceIds == null || name < 0 || name >= mResourceIds.length) {
+        if (mResourceIds == null || name < 1 || name >= mResourceIds.length) {
             return 0;
         }
         return mResourceIds[name];
