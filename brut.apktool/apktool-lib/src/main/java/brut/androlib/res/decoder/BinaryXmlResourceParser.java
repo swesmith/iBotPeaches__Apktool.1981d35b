@@ -430,10 +430,9 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
 
     private String decodeFromResourceId(ResId resId) throws AndrolibException {
         if (resId != ResId.NULL) {
-            try {
+        
                 return mTable.getEntrySpec(resId).getName();
-            } catch (UndefinedResObjectException | FrameworkNotFoundException ignored) {
-            }
+        
         }
         return null;
     }
