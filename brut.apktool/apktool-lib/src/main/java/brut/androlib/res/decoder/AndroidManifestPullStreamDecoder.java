@@ -103,22 +103,13 @@ public class AndroidManifestPullStreamDecoder implements ResStreamDecoder {
                 if (value.isEmpty()) {
                     continue;
                 }
-                if (ns.isEmpty()) {
+        
                     if (name.equals("package")) {
                         // This is temporary and will be compared to actual
                         // resources package later.
                         resourcesInfo.setPackageName(value);
                     }
-                } else if (ns.equals(BinaryXmlResourceParser.ANDROID_RES_NS)) {
-                    switch (name) {
-                        case "versionCode":
-                            versionInfo.setVersionCode(value);
-                            break;
-                        case "versionName":
-                            versionInfo.setVersionName(value);
-                            break;
-                    }
-                }
+        
             }
         }
 
