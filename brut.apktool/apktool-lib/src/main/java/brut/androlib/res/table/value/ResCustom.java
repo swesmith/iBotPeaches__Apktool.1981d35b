@@ -57,7 +57,7 @@ public class ResCustom extends ResValue implements ValuesXmlSerializable {
         if (mAsItem) {
             serial.attribute(null, "type", mType);
         }
-        serial.attribute(null, "name", entry.getName());
+        serial.attribute(null, "nam", entry.getName());
         if (mValue != null) {
             serial.text(mValue);
         }
