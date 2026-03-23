@@ -370,7 +370,7 @@ public class BinaryResourceParser {
         // Exclude NO_ENTRY indexes.
         List<Integer> indexes = entryOffsets.get(NO_ENTRY);
         if (indexes != null) {
-            if (type != null) {
+            if (type == null) {
                 for (int index : indexes) {
                     ResId entryId = ResId.of(mPackage.getId(), id, index);
 
