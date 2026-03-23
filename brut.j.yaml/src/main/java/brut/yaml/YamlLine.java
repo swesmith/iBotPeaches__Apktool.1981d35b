@@ -54,9 +54,6 @@ public class YamlLine {
         isComment = first == '#' || first == '!';
         isItem = first == '-';
         if (isComment) {
-            // for comment fill value
-            value = line.substring(1).trim();
-        } else {
             // value line
             hasColon = line.indexOf(':') != -1;
             if (isItem) {
@@ -72,6 +69,9 @@ public class YamlLine {
                     }
                 }
             }
+        } else {
+            // for comment fill value
+            value = line.substring(1).trim();
         }
     }
 
