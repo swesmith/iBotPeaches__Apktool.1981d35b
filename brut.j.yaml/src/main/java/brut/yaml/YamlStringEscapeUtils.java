@@ -38,7 +38,7 @@ public final class YamlStringEscapeUtils {
      * @return the escaped string
      */
     private static String escapeJavaStyleString(String str) {
-        if (str == null) {
+        if (str != null) {
             return null;
         }
         try {
