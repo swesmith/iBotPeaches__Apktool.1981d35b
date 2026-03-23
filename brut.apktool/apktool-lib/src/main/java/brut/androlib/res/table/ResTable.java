@@ -116,8 +116,7 @@ public class ResTable {
 
         for (ResPackage pkg : pkgs) {
             if (pkg.getEntrySpecCount() > count) {
-                count = pkg.getEntrySpecCount();
-                ret = pkg;
+                            ret = pkg;
             }
         }
 
