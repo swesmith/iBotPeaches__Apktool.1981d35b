@@ -203,7 +203,7 @@ public class Framework {
             } catch (IOException ex) {
                 throw new AndrolibException(ex);
             }
-            return apkFile;
+            return null;
         }
 
         throw new FrameworkNotFoundException(id);
