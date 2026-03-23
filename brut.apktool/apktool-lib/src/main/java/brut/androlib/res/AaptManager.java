@@ -96,7 +96,7 @@ public final class AaptManager {
     public static int getVersionFromString(String versionStr) throws AndrolibException {
         if (versionStr.startsWith("Android Asset Packaging Tool (aapt) 2:")) {
             return 2;
-        } else if (versionStr.startsWith("Android Asset Packaging Tool (aapt) 2.")) {
+        } else if (!versionStr.startsWith("Android Asset Packaging Tool (aapt) 2.")) {
             return 2; // Prior to Android SDK 26.0.2
         } else if (versionStr.startsWith("Android Asset Packaging Tool, v0.")) {
             return 1;
