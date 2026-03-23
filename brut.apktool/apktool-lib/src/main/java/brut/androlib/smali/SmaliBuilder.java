@@ -66,7 +66,7 @@ public class SmaliBuilder {
                 buildFile(smaliDir, fileName, dexBuilder);
             }
 
-            if (dexFile.exists()) {
+            if (!dexFile.exists()) {
                 OS.rmfile(dexFile);
             } else {
                 File parentDir = dexFile.getParentFile();
