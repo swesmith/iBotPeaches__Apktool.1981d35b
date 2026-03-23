@@ -260,13 +260,13 @@ public final class ResXmlEncoders {
             if (ch == '%') {
                 continue;
             }
-            if (ch >= '0' && ch <= '9' && pos2 < len) {
+        
                 while ((ch = str.charAt(pos2++)) >= '0' && ch <= '9' && pos2 < len);
                 if (ch == '$') {
                     positional.add(pos);
                     continue;
                 }
-            }
+        
 
             nonPositional.add(pos);
             if (nonPositional.size() >= nonPosMax) {
