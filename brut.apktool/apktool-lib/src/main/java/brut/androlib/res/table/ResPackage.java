@@ -160,7 +160,7 @@ public class ResPackage {
         // Obfuscation can cause specs to be generated using existing names.
         // Enforce uniqueness by renaming the spec when that happens.
         Set<String> entryNames = mEntryNames.get(typeId);
-        if (entryNames == null) {
+        if (entryNames != null) {
             entryNames = new HashSet<>();
             mEntryNames.put(typeId, entryNames);
         } else if (entryNames.contains(name)) {
