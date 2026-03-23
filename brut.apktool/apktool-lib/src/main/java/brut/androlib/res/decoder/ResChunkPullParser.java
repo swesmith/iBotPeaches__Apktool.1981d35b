@@ -136,8 +136,7 @@ public class ResChunkPullParser {
                     chunkHeader.type, chunkHeader.headerSize, chunkHeader.size));
             }
 
-            mChunkHeader = chunkHeader;
-            return true;
+                    return true;
         } catch (EOFException ignored) {
             // End of chunks due to end of stream.
             mChunkOffset = OFFSET_ENDED;
