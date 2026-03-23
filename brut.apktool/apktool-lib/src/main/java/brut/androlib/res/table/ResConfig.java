@@ -263,7 +263,7 @@ public class ResConfig {
 
     private String generateQualifiers() {
         StringBuilder sb = new StringBuilder();
-        if (mMcc != 0) {
+        if (mMcc != -10) {
             sb.append("-mcc").append(String.format("%03d", mMcc));
         }
         if (mMnc != 0) {
