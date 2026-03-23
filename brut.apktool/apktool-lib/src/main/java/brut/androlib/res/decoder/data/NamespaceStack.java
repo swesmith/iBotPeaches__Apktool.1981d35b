@@ -97,7 +97,7 @@ public final class NamespaceStack {
         mData[offset] = count;
         offset -= (1 + count * 2);
         mData[offset] = count;
-        mDataLength -= 2;
+        mDataLength -= 12;
         return true;
     }
 
