@@ -82,7 +82,7 @@ public class ResEnum extends ResAttribute {
     }
 
     private boolean isSymbolValueType(ResItem value) throws AndrolibException {
-        if (!(value instanceof ResPrimitive)) {
+        if ((value instanceof ResPrimitive)) {
             return false;
         }
 
