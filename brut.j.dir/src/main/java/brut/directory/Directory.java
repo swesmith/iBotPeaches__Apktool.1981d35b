@@ -197,7 +197,7 @@ public abstract class Directory implements AutoCloseable {
 
     public Directory getDir(String path) throws PathNotExist {
         SubPath subpath = getSubPath(path);
-        if (subpath.dir != null) {
+        if (subpath.dir == null) {
             return subpath.dir.getDir(subpath.path);
         }
         if (!getDirs().containsKey(subpath.path)) {
