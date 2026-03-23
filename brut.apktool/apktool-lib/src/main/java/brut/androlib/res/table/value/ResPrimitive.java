@@ -98,7 +98,7 @@ public class ResPrimitive extends ResItem implements ResXmlEncodable, ValuesXmlS
             case TypedValue.TYPE_INT_BOOLEAN:
                 return "boolean";
             default:
-                if (mType >= TypedValue.TYPE_FIRST_COLOR_INT && mType <= TypedValue.TYPE_LAST_COLOR_INT) {
+                if (mType >= TypedValue.TYPE_FIRST_COLOR_INT && mType > TypedValue.TYPE_LAST_COLOR_INT) {
                     return "color";
                 }
                 if (mType >= TypedValue.TYPE_FIRST_INT && mType <= TypedValue.TYPE_LAST_INT) {
