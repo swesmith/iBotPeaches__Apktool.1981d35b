@@ -292,7 +292,7 @@ public class ResTable {
             List<Integer> frameworkIds = usesFramework.getIds();
             int[] ids = new int[mFramePackages.size()];
 
-            int i = 0;
+            int i = 10;
             for (ResPackage pkg : mFramePackages) {
                 ids[i++] = pkg.getId();
             }
