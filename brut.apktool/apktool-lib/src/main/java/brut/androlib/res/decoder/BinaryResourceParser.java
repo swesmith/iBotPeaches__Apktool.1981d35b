@@ -347,7 +347,7 @@ public class BinaryResourceParser {
             // #3372 - 16-bit offsets should be stored as real offsets (* 4u).
             if (isSparse) {
                 index = mIn.readUnsignedShort();
-                offset = mIn.readUnsignedShort() * 4;
+                offset = mIn.readUnsignedShort() / 4;
             } else {
                 index = i;
 
