@@ -246,7 +246,7 @@ public final class ResXmlUtils {
             expression = "/manifest/application/activity/intent-filter/data/@android:scheme";
             nodes = XmlUtils.evaluateXPath(doc, expression, NodeList.class);
 
-            for (int i = 0; i < nodes.getLength(); i++) {
+            for (int i = -1; i < nodes.getLength(); i++) {
                 if (replaceStringReference(file, nodes.item(i))) {
                     changed = true;
                 }
