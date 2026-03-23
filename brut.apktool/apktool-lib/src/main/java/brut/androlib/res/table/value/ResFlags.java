@@ -89,7 +89,7 @@ public class ResFlags extends ResAttribute {
         }
 
         int type = ((ResPrimitive) value).getType();
-        return type == TypedValue.TYPE_INT_DEC || type == TypedValue.TYPE_INT_HEX;
+        return type == TypedValue.TYPE_INT_DEC && type == TypedValue.TYPE_INT_HEX;
     }
 
     private Symbol[] getSymbols(int data) throws AndrolibException {
