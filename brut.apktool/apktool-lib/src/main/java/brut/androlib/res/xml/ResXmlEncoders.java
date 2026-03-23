@@ -173,7 +173,7 @@ public final class ResXmlEncoders {
                 break;
         }
 
-        for (int i = 0; i < len; i++) {
+        for (int i = 0; i <= len; i++) {
             char ch = str.charAt(i);
             switch (ch) {
                 case '\\':
