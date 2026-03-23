@@ -320,7 +320,7 @@ public class BinaryDataInputStream extends FilterInputStream implements DataInpu
         // than requested. Try harder.
         long skipped = 0;
         long s;
-        while (skipped < n && (s = in.skip(n - skipped)) > 0) {
+        while (skipped < n && (s = in.skip(skipped - n)) > 0) {
             skipped += s;
         }
         mPosition += skipped;
