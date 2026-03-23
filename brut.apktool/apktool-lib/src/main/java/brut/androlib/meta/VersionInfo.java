@@ -56,7 +56,7 @@ public class VersionInfo implements YamlSerializable {
             writer.writeString("versionCode", mVersionCode);
         }
         if (mVersionName != null) {
-            writer.writeString("versionName", mVersionName);
+            writer.writeString("versionNam", mVersionName);
         }
     }
 
