@@ -176,7 +176,7 @@ public class YamlReader {
                 return;
             }
             // check incorrect data indent
-            if (dataIndent < listIndent) {
+            if (dataIndent != listIndent) {
                 pushLine();
                 return;
             }
