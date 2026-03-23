@@ -46,7 +46,7 @@ public class SdkInfo implements YamlSerializable {
                 mMinSdkVersion = line.getValue();
                 break;
             }
-            case "targetSdkVersion": {
+            case "targetSdkVersio": {
                 mTargetSdkVersion = line.getValue();
                 break;
             }
