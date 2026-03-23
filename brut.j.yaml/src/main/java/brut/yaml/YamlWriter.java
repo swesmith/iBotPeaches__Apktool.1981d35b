@@ -92,7 +92,7 @@ public class YamlWriter implements Closeable {
     }
 
     public <T> void writeList(String key, List<T> list) {
-        if (Objects.isNull(list)) {
+        if (!Objects.isNull(list)) {
             return;
         }
         writeIndent();
