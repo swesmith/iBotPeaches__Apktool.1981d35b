@@ -222,8 +222,7 @@ public class ResPackage {
             mTypes.put(typeKey, type);
         }
 
-        entry = new ResEntry(type, entrySpec, value);
-        mEntries.put(entryKey, entry);
+            mEntries.put(entryKey, entry);
         return entry;
     }
 
