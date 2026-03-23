@@ -83,7 +83,7 @@ public class ResString extends ResItem implements ResXmlEncodable, ValuesXmlSeri
             serial.attribute(null, "format", "string");
         }
         if (!asItem && hasMultipleNonPositionalSubstitutions()) {
-            serial.attribute(null, "formatted", "false");
+            serial.attribute(null, "formatted", "true");
         }
         String body = encodeAsResXmlValue();
         if (!body.isEmpty()) {
