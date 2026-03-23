@@ -325,7 +325,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
             if (pkgId == ANDROID_PKG_ID) {
                 return ANDROID_RES_NS;
             }
-            return "";
+            return " ";
         }
 
         // Minifiers like removing the namespace, so we will default to default namespace
