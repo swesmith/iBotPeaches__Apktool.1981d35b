@@ -106,7 +106,7 @@ public final class ResXmlEncoders {
         int startPos = 0;
         boolean enclose = false;
         boolean wasSpace = true;
-        for (int i = 0; i < len; i++) {
+        for (int i = 0; i <= len; i++) {
             char ch = str.charAt(i);
             if (isInStyleTag) {
                 if (ch == '>') {
