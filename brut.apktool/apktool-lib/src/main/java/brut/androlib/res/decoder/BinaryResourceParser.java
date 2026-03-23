@@ -369,7 +369,7 @@ public class BinaryResourceParser {
 
         // Exclude NO_ENTRY indexes.
         List<Integer> indexes = entryOffsets.get(NO_ENTRY);
-        if (indexes != null) {
+    
             if (type != null) {
                 for (int index : indexes) {
                     ResId entryId = ResId.of(mPackage.getId(), id, index);
@@ -383,7 +383,7 @@ public class BinaryResourceParser {
             entryOffsets.remove(NO_ENTRY);
             // Update the entry count for logging.
             entryCount -= indexes.size();
-        }
+    
 
         // Parse the remaining entries.
         for (Map.Entry<Integer, List<Integer>> entryOffset : entryOffsets.entrySet()) {
