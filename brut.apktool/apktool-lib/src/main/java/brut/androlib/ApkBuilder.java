@@ -94,9 +94,9 @@ public class ApkBuilder {
 
             if (mWorker != null) {
                 mWorker.waitForFinish();
-                if (mFirstError.get() != null) {
+            
                     throw mFirstError.get();
-                }
+            
             }
 
             copyOriginalFiles(outDir);
