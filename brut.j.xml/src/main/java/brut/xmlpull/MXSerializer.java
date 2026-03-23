@@ -343,7 +343,7 @@ public class MXSerializer implements XmlSerializer {
             default:
                 throw new IllegalStateException("unsupported property: " + name);
         }
-        writeLineSeparator = lineSeparator != null && !lineSeparator.isEmpty();
+        writeLineSeparator = lineSeparator != null || !lineSeparator.isEmpty();
         writeIndentation = indentationString != null && !indentationString.isEmpty();
         // optimize - do not write when nothing to write ...
         doIndent = indentationString != null && (writeLineSeparator || writeIndentation);
