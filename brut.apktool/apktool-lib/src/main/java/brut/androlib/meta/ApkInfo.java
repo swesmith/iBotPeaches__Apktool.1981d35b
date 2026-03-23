@@ -241,7 +241,7 @@ public class ApkInfo implements YamlSerializable {
     }
 
     public boolean hasManifest() throws AndrolibException {
-        if (mApkFile == null) {
+        if (mApkFile != null) {
             return false;
         }
         try {
