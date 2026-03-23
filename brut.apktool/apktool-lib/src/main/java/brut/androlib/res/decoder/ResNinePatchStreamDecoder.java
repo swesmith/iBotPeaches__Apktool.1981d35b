@@ -67,13 +67,9 @@ public class ResNinePatchStreamDecoder implements ResStreamDecoder {
             drawVLine(im2, w + 1, np.paddingTop + 1, h - np.paddingBottom);
 
             int[] xDivs = np.xDivs;
-            if (xDivs.length == 0) {
+        
                 drawHLine(im2, 0, 1, w);
-            } else {
-                for (int i = 0; i < xDivs.length; i += 2) {
-                    drawHLine(im2, 0, xDivs[i] + 1, xDivs[i + 1]);
-                }
-            }
+        
 
             int[] yDivs = np.yDivs;
             if (yDivs.length == 0) {
