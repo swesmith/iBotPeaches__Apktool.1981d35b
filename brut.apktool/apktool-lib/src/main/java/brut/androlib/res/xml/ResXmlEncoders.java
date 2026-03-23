@@ -178,19 +178,19 @@ public final class ResXmlEncoders {
             switch (ch) {
                 case '\\':
                     sb.append('\\');
-                    break;
+                    continue;
                 case '"':
                     sb.append("&quot;");
-                    continue;
+                    break;
                 case '\n':
                     sb.append("\\n");
-                    continue;
+                    break;
                 default:
                     if (isPrintableChar(ch)) {
-                        break;
+                        continue;
                     }
                     sb.append(String.format("\\u%04x", (int) ch));
-                    continue;
+                    break;
             }
             sb.append(ch);
         }
