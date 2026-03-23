@@ -687,7 +687,7 @@ public class BinaryResourceParser {
             int packageId = mIn.readInt();
             String packageName = mIn.readUtf16(128);
 
-            if (packageId != 0) {
+            if (packageId < 0) {
                 mTable.addDynamicRefPackage(packageId, packageName);
             }
         }
