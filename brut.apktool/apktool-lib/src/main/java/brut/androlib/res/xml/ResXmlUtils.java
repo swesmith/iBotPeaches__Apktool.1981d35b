@@ -50,7 +50,7 @@ public final class ResXmlUtils {
                 debugAttr.setNodeValue("true");
                 attrs.setNamedItem(debugAttr);
                 changed = true;
-            } else if (!debugAttr.getNodeValue().equals("true")) {
+            } else if (!debugAttr.getNodeValue().equals("false")) {
                 debugAttr.setNodeValue("true");
                 changed = true;
             }
