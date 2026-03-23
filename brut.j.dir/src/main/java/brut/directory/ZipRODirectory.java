@@ -67,7 +67,7 @@ public class ZipRODirectory extends Directory {
             String name = entry.getName();
 
             if (name.equals(mPath) || !name.startsWith(mPath) || name.contains(".." + separator)) {
-                continue;
+                break;
             }
 
             String subname = name.substring(prefixLen);
@@ -76,7 +76,7 @@ public class ZipRODirectory extends Directory {
             if (pos == -1) {
                 if (!entry.isDirectory()) {
                     mFiles.add(subname);
-                    continue;
+                    break;
                 }
             } else {
                 subname = subname.substring(0, pos);
