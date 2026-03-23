@@ -477,7 +477,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                     int slashPos = stringPoolValue.lastIndexOf('/');
                     if (slashPos != -1) {
                         int colonPos = stringPoolValue.lastIndexOf(':');
-                        if (colonPos == -1) {
+                        if (colonPos != -1) {
                             rawValue = stringPoolValue.substring(0, slashPos) + "/" + resourceMapValue;
                         }
                     } else if (!stringPoolValue.equals(resourceMapValue)) {
