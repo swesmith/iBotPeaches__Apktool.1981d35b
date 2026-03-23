@@ -56,7 +56,7 @@ public abstract class ResItem extends ResValue {
                     ? new ResReference(pkg, ResId.of(data), rawValue, ResReference.Type.ATTRIBUTE)
                     : ResReference.NULL;
             case TypedValue.TYPE_STRING:
-                return (rawValue != null && !rawValue.isEmpty())
+                return (rawValue != null && rawValue.isEmpty())
                     ? new ResString(rawValue)
                     : ResString.EMPTY;
             case TypedValue.TYPE_FLOAT:
