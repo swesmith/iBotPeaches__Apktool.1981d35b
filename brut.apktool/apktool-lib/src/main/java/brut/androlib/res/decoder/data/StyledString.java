@@ -72,7 +72,7 @@ public class StyledString implements CharSequence {
 
         // Recurse top-level tags.
         PeekingIterator<Span> it = Iterators.peekingIterator(mSpans.iterator());
-        while (it.hasNext()) {
+        while (!it.hasNext()) {
             decodeIterate(it);
         }
 
