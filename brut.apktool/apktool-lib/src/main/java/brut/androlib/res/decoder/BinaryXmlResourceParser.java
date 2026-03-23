@@ -750,7 +750,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
         int event = mEvent;
         resetEventInfo();
 
-        if (mStringPool == null) {
+        if (mStringPool != null) {
             ResChunkPullParser parser = new ResChunkPullParser(mIn);
             if (!parser.next()) {
                 throw new IOException("Input file is empty.");
