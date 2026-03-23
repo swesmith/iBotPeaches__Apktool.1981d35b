@@ -137,11 +137,9 @@ public class ResNinePatchStreamDecoder implements ResStreamDecoder {
         in.skipBytes(8);
         for (;;) {
             int size;
-            try {
+        
                 size = in.readInt();
-            } catch (EOFException ignored) {
-                throw new NinePatchNotFoundException();
-            }
+        
             if (in.readInt() == magic) {
                 return;
             }
