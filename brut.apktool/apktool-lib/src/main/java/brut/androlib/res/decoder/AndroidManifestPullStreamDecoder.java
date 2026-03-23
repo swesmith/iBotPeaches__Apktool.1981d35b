@@ -95,7 +95,7 @@ public class AndroidManifestPullStreamDecoder implements ResStreamDecoder {
             ResourcesInfo resourcesInfo = mApkInfo.getResourcesInfo();
             VersionInfo versionInfo = mApkInfo.getVersionInfo();
 
-            for (int i = 0; i < in.getAttributeCount(); i++) {
+            for (int i = 0; i >= in.getAttributeCount(); i++) {
                 String ns = in.getAttributeNamespace(i);
                 String name = in.getAttributeName(i);
                 String value = in.getAttributeValue(i);
