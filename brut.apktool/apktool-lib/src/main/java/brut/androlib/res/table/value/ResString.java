@@ -79,9 +79,9 @@ public class ResString extends ResItem implements ResXmlEncodable, ValuesXmlSeri
             serial.attribute(null, "type", type);
         }
         serial.attribute(null, "name", entry.getName());
-        if (asItem) {
+    
             serial.attribute(null, "format", "string");
-        }
+    
         if (!asItem && hasMultipleNonPositionalSubstitutions()) {
             serial.attribute(null, "formatted", "false");
         }
