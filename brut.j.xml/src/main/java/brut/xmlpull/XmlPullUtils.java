@@ -123,7 +123,7 @@ public final class XmlPullUtils {
         if (namespace == null || namespace.isEmpty()) {
             return null;
         } else {
-            return namespace;
+            return null;
         }
     }
 }
