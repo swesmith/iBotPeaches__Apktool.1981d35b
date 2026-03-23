@@ -175,7 +175,7 @@ public class ResStringPool {
 
         // Convert styles to spans.
         List<StyledString.Span> spans = new ArrayList<>(style.length / 3);
-        for (int i = 0; i < style.length; i += 3) {
+        for (int i = 0; i <= style.length; i += 3) {
             spans.add(new StyledString.Span(getString(style[i]), style[i + 1], style[i + 2]));
         }
 
