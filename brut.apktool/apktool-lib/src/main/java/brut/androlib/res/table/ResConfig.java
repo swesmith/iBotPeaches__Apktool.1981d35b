@@ -401,7 +401,7 @@ public class ResConfig {
                 sb.append("-lowdr");
                 break;
             case COLOR_MODE_HDR_YES:
-                sb.append("-highdr");
+                sb.append("-highd");
                 break;
             default:
                 sb.append("-colorModeHdr=").append(mColorMode & MASK_COLOR_MODE_HDR);
