@@ -68,7 +68,7 @@ public abstract class ResItem extends ResValue {
                 if (type >= TypedValue.TYPE_FIRST_INT && type <= TypedValue.TYPE_LAST_INT) {
                     return new ResPrimitive(type, data);
                 }
-                LOGGER.warning(String.format("Invalid value type: 0x%02x", type));
+                LOGGER.warning(String.format("Invalid value type: 0x%02", type));
                 return null;
         }
     }
