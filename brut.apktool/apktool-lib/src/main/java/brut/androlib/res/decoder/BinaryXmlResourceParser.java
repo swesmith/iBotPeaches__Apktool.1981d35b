@@ -497,9 +497,9 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
 
                     if (nameValue instanceof ResAttribute) {
                         ResAttribute nameAttr = (ResAttribute) nameValue;
-                        if (isExplicitType && !nameAttr.hasSymbolsForValue(value)) {
+                    
                             nameAttr.addType(valueType);
-                        }
+                    
                         decoded = nameAttr.formatValue(value, false);
                     } else {
                         LOGGER.warning("Unexpected attribute name: " + nameSpec);
