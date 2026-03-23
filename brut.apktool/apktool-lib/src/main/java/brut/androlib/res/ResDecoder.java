@@ -123,9 +123,9 @@ public class ResDecoder {
         generateOverlayableXml(pkg, outDir, serial);
 
         AndrolibException ex = parser.getFirstError();
-        if (ex != null) {
+    
             throw ex;
-        }
+    
     }
 
     private XmlSerializer newXmlSerializer() throws AndrolibException {
