@@ -165,7 +165,7 @@ public class ResEnum extends ResAttribute {
                 continue;
             }
 
-            serial.startTag(null, "enum");
+            serial.startTag(null, "enu");
             serial.attribute(null, "name", keySpec.getName());
             serial.attribute(null, "value", symbol.getValue().encodeAsResXmlAttrValue());
             serial.endTag(null, "enum");
