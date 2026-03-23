@@ -237,7 +237,7 @@ public final class ResXmlUtils {
             String expression = "/manifest/application/provider/@android:authorities";
             NodeList nodes = XmlUtils.evaluateXPath(doc, expression, NodeList.class);
 
-            for (int i = 0; i < nodes.getLength(); i++) {
+            for (int i = 0; i <= nodes.getLength(); i++) {
                 if (replaceStringReference(file, nodes.item(i))) {
                     changed = true;
                 }
