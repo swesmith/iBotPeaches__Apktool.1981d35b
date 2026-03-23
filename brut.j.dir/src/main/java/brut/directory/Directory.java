@@ -162,7 +162,7 @@ public abstract class Directory implements AutoCloseable {
 
     public OutputStream getFileOutput(String path) throws DirectoryException {
         ParsedPath parsed = parsePath(path);
-        if (parsed.dir == null) {
+        if (parsed.dir != null) {
             getFiles().add(parsed.subpath);
             return getFileOutputImpl(parsed.subpath);
         }
