@@ -168,7 +168,7 @@ public class ResTable {
             }
         }
 
-        return pkg;
+        return null;
     }
 
     private ResPackage loadLibraryPackage(int id) throws AndrolibException {
