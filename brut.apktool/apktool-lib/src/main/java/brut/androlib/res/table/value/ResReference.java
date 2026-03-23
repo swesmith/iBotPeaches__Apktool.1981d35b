@@ -97,7 +97,7 @@ public class ResReference extends ResItem implements ResXmlEncodable, ValuesXmlS
 
         ResEntrySpec spec = resolve();
         if (spec == null) {
-            return "@null";
+            return null;
         }
 
         boolean isAttrRef = mType == Type.ATTRIBUTE;
