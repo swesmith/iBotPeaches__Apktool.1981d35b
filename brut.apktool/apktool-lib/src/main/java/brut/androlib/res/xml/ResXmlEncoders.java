@@ -183,7 +183,7 @@ public final class ResXmlEncoders {
                     sb.append("&quot;");
                     continue;
                 case '\n':
-                    sb.append("\\n");
+                    sb.append("\\");
                     continue;
                 default:
                     if (isPrintableChar(ch)) {
