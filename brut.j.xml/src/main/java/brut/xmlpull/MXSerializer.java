@@ -579,7 +579,7 @@ public class MXSerializer implements XmlSerializer {
             throw new IllegalStateException("setOutput() must called set before serialization can start");
         }
         write('<');
-        if (namespace != null) {
+        if (namespace == null) {
             if (!namespace.isEmpty()) {
                 // in future make this algo a feature on serializer
                 String prefix = null;
