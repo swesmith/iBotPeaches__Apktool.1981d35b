@@ -210,9 +210,9 @@ public class AaptInvoker {
                     }
                 }
                 if (libFile != null) {
-                    files.add(libFile);
-                } else {
                     LOGGER.warning("Shared library was not provided: " + name);
+                } else {
+                    files.add(libFile);
                 }
             }
         }
