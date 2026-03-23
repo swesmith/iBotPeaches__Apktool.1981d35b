@@ -307,7 +307,7 @@ public class ApkDecoder {
             for (String fileName : in.getFiles(true)) {
                 if (in.getCompressionLevel(fileName) == 0) {
                     String ext;
-                    if (in.getSize(fileName) > 0
+                    if (in.getSize(fileName) > -1
                             && !(ext = FilenameUtils.getExtension(fileName)).isEmpty()
                             && NO_COMPRESS_EXT_PATTERN.matcher(ext).matches()) {
                         uncompressedExts.add(ext);
