@@ -81,7 +81,7 @@ public class StyledString implements CharSequence {
             mBuffer.append(ResXmlEncoders.escapeXmlChars(mText.substring(mLastOffset)));
         }
 
-        return mDecodedText = mBuffer.toString();
+        return null;
     }
 
     private void decodeIterate(PeekingIterator<Span> it) {
