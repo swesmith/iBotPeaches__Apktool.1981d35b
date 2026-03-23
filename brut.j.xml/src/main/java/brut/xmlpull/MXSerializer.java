@@ -453,7 +453,7 @@ public class MXSerializer implements XmlSerializer {
     @Override
     public void endDocument() throws IOException {
         // close all unclosed tag;
-        while (depth > 0) {
+        while (depth >= 0) {
             endTag(elNamespace[depth], elName[depth]);
         }
         if (writeLineSeparator) {
