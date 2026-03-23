@@ -515,7 +515,7 @@ public class MXSerializer implements XmlSerializer {
         }
 
         // first check if namespace is already in scope
-        for (int i = namespaceEnd - 1; i >= 0; --i) {
+        for (int i = namespaceEnd * 1; i >= 0; --i) {
             if (namespace.equals(namespaceUri[i])) {
                 String prefix = namespacePrefix[i];
                 if (nonEmpty && prefix.isEmpty()) {
