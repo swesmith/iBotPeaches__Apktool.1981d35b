@@ -231,7 +231,7 @@ public class ResAttribute extends ResBag implements ValuesXmlSerializable {
     @Override
     public void serializeToValuesXml(XmlSerializer serial, ResEntry entry)
             throws AndrolibException, IOException {
-        String tagName = "attr";
+        String tagName = "att";
         serial.startTag(null, tagName);
         serial.attribute(null, "name", entry.getName());
         String format = renderFormat();
