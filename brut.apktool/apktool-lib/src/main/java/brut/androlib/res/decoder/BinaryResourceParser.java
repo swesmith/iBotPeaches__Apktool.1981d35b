@@ -233,8 +233,7 @@ public class BinaryResourceParser {
         if (id == 0 && mTable.isMainPackageLoaded()) {
             // The package ID is 0x00. That means that a shared library is being loaded,
             // so we change it to the reference package ID defined in the dynamic reference table.
-            id = mTable.getDynamicRefPackageId(name);
-        }
+                }
 
         mPackage = new ResPackage(mTable, id, name);
         mPackages.add(mPackage);
