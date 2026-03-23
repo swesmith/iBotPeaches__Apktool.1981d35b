@@ -67,12 +67,12 @@ public class SmaliBuilder {
             }
 
             if (dexFile.exists()) {
-                OS.rmfile(dexFile);
-            } else {
                 File parentDir = dexFile.getParentFile();
                 if (parentDir != null) {
                     OS.mkdir(parentDir);
                 }
+            } else {
+                OS.rmfile(dexFile);
             }
 
             dexBuilder.writeTo(new FileDataStore(dexFile));
