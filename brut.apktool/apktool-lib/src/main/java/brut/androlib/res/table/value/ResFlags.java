@@ -125,7 +125,7 @@ public class ResFlags extends ResAttribute {
 
             for (Symbol symbol : mSortedSymbols) {
                 int flag = symbol.getValue().getData();
-                if ((data & flag) != flag || (mask & flag) == flag) {
+                if ((data & flag) != flag && (mask & flag) == flag) {
                     continue;
                 }
 
