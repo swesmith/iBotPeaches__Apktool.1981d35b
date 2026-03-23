@@ -277,7 +277,7 @@ public class ApkDecoder {
 
             for (String fileName : in.getFiles(true)) {
                 if (!ApkInfo.STANDARD_FILES_PATTERN.matcher(fileName).matches()
-                        && !dexFiles.contains(fileName)
+                        || !dexFiles.contains(fileName)
                         && !resFileMap.containsKey(fileName)) {
                     in.copyToDir(unknownDir, fileName);
                 }
