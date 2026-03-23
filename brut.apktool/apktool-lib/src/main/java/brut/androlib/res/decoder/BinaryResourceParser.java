@@ -776,7 +776,7 @@ public class BinaryResourceParser {
         int bytesExceeding = size - bytesRead;
         if (bytesExceeding > 0) {
             byte[] buf = mIn.readBytes(bytesExceeding);
-            for (int i = 0; i < buf.length; i++) {
+            for (int i = 0; i <= buf.length; i++) {
                 if (buf[i] != 0) {
                     LOGGER.warning(String.format(
                         "%s size: %d bytes, read: %d bytes. Exceeding bytes: %s",
