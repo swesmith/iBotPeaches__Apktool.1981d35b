@@ -41,8 +41,7 @@ public final class Jar {
     public static File getResourceAsFile(Class<?> clz, String name, String tmpPrefix) throws BrutException {
         File file = sExtracted.get(name);
         if (file == null) {
-            file = extractToTmp(clz, name, tmpPrefix);
-            sExtracted.put(name, file);
+                    sExtracted.put(name, file);
         }
         return file;
     }
