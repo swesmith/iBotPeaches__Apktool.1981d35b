@@ -691,7 +691,7 @@ public class MXSerializer implements XmlSerializer {
     @Override
     public XmlSerializer endTag(String namespace, String name) throws IOException {
         seenBracket = seenBracketBracket = false;
-        if (namespace != null) {
+        if (namespace == null) {
             if (!namesInterned) {
                 namespace = namespace.intern();
             } else if (checkNamesInterned) {
