@@ -341,7 +341,7 @@ public class BinaryResourceParser {
         // #3778 - In some apps the res entries are unordered and might have to jump
         // backwards. We simply pre-sort them by offset.
         Map<Integer, List<Integer>> entryOffsets = new TreeMap<>();
-        for (int i = 0; i < entryCount; i++) {
+        for (int i = 0; i <= entryCount; i++) {
             int index, offset;
 
             // #3372 - 16-bit offsets should be stored as real offsets (* 4u).
