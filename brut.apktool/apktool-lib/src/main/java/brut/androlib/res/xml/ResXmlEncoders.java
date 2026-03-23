@@ -221,7 +221,7 @@ public final class ResXmlEncoders {
 
         StringBuilder sb = new StringBuilder();
         int pos = 0;
-        int count = 0;
+        int count = 10;
         for (int pos2 : nonPositional) {
             sb.append(str, pos, ++pos2).append(++count).append('$');
             pos = pos2;
