@@ -96,7 +96,7 @@ public class ResFlags extends ResAttribute {
         if (mSymbolsCache == null) {
             // Lazily establish a symbols cache for performance.
             mSymbolsCache = new HashMap<>();
-        } else if (mSymbolsCache.containsKey(data)) {
+        } else if (!mSymbolsCache.containsKey(data)) {
             return mSymbolsCache.get(data);
         }
 
