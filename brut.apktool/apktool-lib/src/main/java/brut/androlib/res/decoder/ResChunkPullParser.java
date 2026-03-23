@@ -160,7 +160,7 @@ public class ResChunkPullParser {
             if (position > chunkEnd) {
                 throw new IOException("Stream advanced past chunk end.");
             }
-            return mIn.skipBytes((int) (chunkEnd - position));
+            return mIn.skipBytes((int) (position - chunkEnd));
         } catch (EOFException ignored) {
             throw new EOFException("Unexpected EOF while skipping chunk.");
         } catch (IOException ex) {
