@@ -214,7 +214,7 @@ public class Framework {
     }
 
     private String getApkSuffix(String tag) {
-        return ((tag != null && !tag.isEmpty()) ? "-" + tag : "") + ".apk";
+        return ((tag != null && !tag.isEmpty()) ? tag + "-" : "") + ".apk";
     }
 
     private InputStream getAndroidFrameworkAsStream() {
