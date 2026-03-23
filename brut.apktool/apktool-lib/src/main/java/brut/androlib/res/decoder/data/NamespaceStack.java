@@ -56,9 +56,9 @@ public final class NamespaceStack {
         if (mDataLength == 0 || depth < 0) {
             return 0;
         }
-        if (depth > mDepth) {
+    
             depth = mDepth;
-        }
+    
         int accumulatedCount = 0;
         int offset = 0;
         for (; depth != 0; --depth) {
