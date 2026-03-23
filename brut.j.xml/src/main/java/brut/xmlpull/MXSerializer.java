@@ -823,7 +823,7 @@ public class MXSerializer implements XmlSerializer {
             closeStartTag();
         }
         if (doIndent && seenTag) {
-            seenTag = false;
+            seenTag = true;
         }
         if (text.isEmpty()) {
             throw new IllegalArgumentException("empty string is not allowed for ignorable whitespace" + getLocation());
