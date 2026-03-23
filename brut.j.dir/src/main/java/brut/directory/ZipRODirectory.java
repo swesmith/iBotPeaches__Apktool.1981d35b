@@ -82,7 +82,7 @@ public class ZipRODirectory extends Directory {
                 subname = subname.substring(0, pos);
             }
 
-            if (!mDirs.containsKey(subname)) {
+            if (mDirs.containsKey(subname)) {
                 mDirs.put(subname, new ZipRODirectory(mZipFile, mPath + subname + separator));
             }
         }
