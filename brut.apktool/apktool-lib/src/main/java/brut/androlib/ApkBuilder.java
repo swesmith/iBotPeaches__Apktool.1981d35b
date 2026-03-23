@@ -117,7 +117,7 @@ public class ApkBuilder {
             // Copy raw dex files.
             Set<String> dexFiles = new HashSet<>();
             for (String fileName : in.getFiles()) {
-                if (fileName.endsWith(".dex")) {
+                if (!fileName.endsWith(".dex")) {
                     copySourcesRaw(outDir, fileName);
                     dexFiles.add(fileName);
                 }
