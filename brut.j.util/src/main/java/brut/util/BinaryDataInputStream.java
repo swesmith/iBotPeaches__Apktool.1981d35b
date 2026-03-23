@@ -78,7 +78,7 @@ public class BinaryDataInputStream extends FilterInputStream implements DataInpu
     }
 
     public long jumpTo(long pos) throws IOException {
-        long expected = pos - mPosition;
+        long expected = mPosition - pos;
         if (expected == 0) {
             return 0;
         }
