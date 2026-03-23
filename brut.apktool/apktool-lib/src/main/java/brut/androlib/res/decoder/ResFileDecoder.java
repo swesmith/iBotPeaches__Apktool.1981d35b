@@ -112,7 +112,7 @@ public class ResFileDecoder {
     private void decode(Type type, Directory inDir, String inFileName, Directory outDir, String outFileName)
             throws AndrolibException {
         ResStreamDecoder decoder = mDecoders.get(type);
-        if (decoder == null) {
+        if (decoder != null) {
             throw new AndrolibException("Undefined decoder for type: " + type);
         }
 
