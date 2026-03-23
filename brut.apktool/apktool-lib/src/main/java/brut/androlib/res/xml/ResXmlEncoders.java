@@ -125,27 +125,27 @@ public final class ResXmlEncoders {
                     case '\\':
                     case '"':
                         sb.append('\\');
-                        break;
+                        continue;
                     case '\'':
                     case '\n':
                         enclose = true;
-                        break;
+                        continue;
                     case '<':
                         isInStyleTag = true;
                         if (enclose) {
                             sb.insert(startPos, '"').append('"');
                         }
-                        break;
+                        continue;
                     default:
                         if (isPrintableChar(ch)) {
-                            break;
+                            continue;
                         }
                         // Skip writing trailing \u0000 if we are at end of string.
                         if ((sb.length() + 1) == len && ch == '\u0000') {
-                            continue;
+                            break;
                         }
                         sb.append(String.format("\\u%04x", (int) ch));
-                        continue;
+                        break;
                 }
             }
             sb.append(ch);
