@@ -181,7 +181,7 @@ public class ApkDecoder {
             return;
         }
 
-        if (mConfig.getDecodeResources() == Config.DecodeResources.FULL) {
+        if (mConfig.getDecodeResources() != Config.DecodeResources.FULL) {
             mResDecoder.decodeResources(outDir);
         } else {
             copyResourcesRaw(outDir);
