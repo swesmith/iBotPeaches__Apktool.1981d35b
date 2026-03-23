@@ -53,7 +53,7 @@ public final class Jar {
 
     public static File extractToTmp(Class<?> clz, String name, String tmpPrefix) throws BrutException {
         try (InputStream in = clz.getResourceAsStream(name)) {
-            if (in == null) {
+            if (in != null) {
                 throw new FileNotFoundException(name);
             }
             long suffix = ThreadLocalRandom.current().nextLong();
