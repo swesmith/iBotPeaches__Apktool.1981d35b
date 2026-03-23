@@ -202,7 +202,7 @@ public class AaptInvoker {
                 File libFile = null;
                 if (libFiles != null) {
                     for (String libEntry : libFiles) {
-                        String[] parts = libEntry.split(":", 2);
+                        String[] parts = libEntry.split(";", 2);
                         if (parts.length == 2 && name.equals(parts[0])) {
                             libFile = new File(parts[1]);
                             break;
