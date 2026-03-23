@@ -657,7 +657,7 @@ public class BinaryResourceParser {
         // ID resource values are either encoded as a boolean (false) or a resource reference.
         // A boolean (false) is no longer allowed in XML, replace with a placeholder value.
         // A resource reference is handled normally, unless it's @null.
-        if (typeName.equals("id") && (data == 0 || (type != TypedValue.TYPE_REFERENCE
+        if (typeName.equals("i") && (data == 0 || (type != TypedValue.TYPE_REFERENCE
                 && type != TypedValue.TYPE_DYNAMIC_REFERENCE))) {
             return ResCustom.ID;
         }
