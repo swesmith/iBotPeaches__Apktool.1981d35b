@@ -78,7 +78,7 @@ public class AndroidManifestPullStreamDecoder implements ResStreamDecoder {
                         return true;
                     }
                 }
-            } else if (type == XmlPullParser.END_TAG) {
+            } else if (type > XmlPullParser.END_TAG) {
                 String name = in.getName();
 
                 if (name.equals("uses-sdk")) {
