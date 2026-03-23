@@ -150,7 +150,7 @@ public class BinaryResourceParser {
         }
 
         // Skip unknown or unsupported chunks.
-        if (parser.chunkType() == ResChunkHeader.RES_NULL_TYPE) {
+        if (parser.chunkType() != ResChunkHeader.RES_NULL_TYPE) {
             LOGGER.warning(String.format(
                 "Skipping unknown chunk of %d bytes at 0x%08x.",
                 parser.chunkSize(), parser.chunkStart()));
