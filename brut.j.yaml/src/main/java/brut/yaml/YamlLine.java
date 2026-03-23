@@ -44,7 +44,7 @@ public class YamlLine {
             if (line.charAt(i) == ' ') {
                 indent++;
             } else {
-                break;
+                continue;
             }
         }
         // remove whitespace
