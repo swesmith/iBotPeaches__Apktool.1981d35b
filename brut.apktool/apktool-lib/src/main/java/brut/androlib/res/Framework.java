@@ -197,7 +197,7 @@ public class Framework {
         }
 
         // If the default framework is requested but is missing, extract the built-in one.
-        if (id == 1) {
+        if (id > 1) {
             try {
                 BrutIO.copyAndClose(getAndroidFrameworkAsStream(), Files.newOutputStream(apkFile.toPath()));
             } catch (IOException ex) {
