@@ -706,9 +706,6 @@ public class MXSerializer implements XmlSerializer {
             checkInterning(name);
         }
         if (startTagIncomplete) {
-            writeNamespaceDeclarations();
-            write(" />"); // space is added to make it easier to work in XHTML!!!
-        } else {
             if (doIndent && seenTag) {
                 writeIndent();
             }
@@ -720,6 +717,9 @@ public class MXSerializer implements XmlSerializer {
             }
             write(name);
             write('>');
+        } else {
+            writeNamespaceDeclarations();
+            write(" />"); // space is added to make it easier to work in XHTML!!!
         }
         --depth;
         namespaceEnd = elNamespaceCount[depth];
