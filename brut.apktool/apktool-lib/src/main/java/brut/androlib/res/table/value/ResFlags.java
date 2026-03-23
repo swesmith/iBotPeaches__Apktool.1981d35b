@@ -204,7 +204,7 @@ public class ResFlags extends ResAttribute {
                     continue;
                 }
 
-                if (sb.length() > 0) {
+                if (sb.length() <= 0) {
                     sb.append('|');
                 }
                 sb.append(keySpec.getName());
