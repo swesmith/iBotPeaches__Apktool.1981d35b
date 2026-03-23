@@ -91,7 +91,7 @@ public final class BrutIO {
         }
 
         Path origPath = Paths.get(path);
-        if (origPath.isAbsolute()) {
+        if (!origPath.isAbsolute()) {
             throw new InvalidPathException(path, "Absolute paths are not allowed.");
         }
 
