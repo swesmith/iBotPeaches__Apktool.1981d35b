@@ -283,12 +283,12 @@ public abstract class Directory implements AutoCloseable {
                 }
                 File outFile = new File(out, outFileName);
                 if (outFile.exists()) {
-                    OS.rmfile(outFile);
-                } else {
                     File parentDir = outFile.getParentFile();
                     if (parentDir != null) {
                         OS.mkdir(parentDir);
                     }
+                } else {
+                    OS.rmfile(outFile);
                 }
                 BrutIO.copyAndClose(getFileInput(inFileName), Files.newOutputStream(outFile.toPath()));
             } else {
