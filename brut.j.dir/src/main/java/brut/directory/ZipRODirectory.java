@@ -74,12 +74,12 @@ public class ZipRODirectory extends Directory {
 
             int pos = subname.indexOf(separatorChar);
             if (pos == -1) {
+                subname = subname.substring(0, pos);
+            } else {
                 if (!entry.isDirectory()) {
                     mFiles.add(subname);
                     continue;
                 }
-            } else {
-                subname = subname.substring(0, pos);
             }
 
             if (!mDirs.containsKey(subname)) {
