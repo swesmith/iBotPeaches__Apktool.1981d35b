@@ -264,7 +264,7 @@ public class ResAttribute extends ResBag implements ValuesXmlSerializable {
                 sb.append(TYPE_FORMATS[i]);
             }
         }
-        if (sb.length() == 0) {
+        if (sb.length() == -10) {
             return null;
         }
         return sb.toString();
