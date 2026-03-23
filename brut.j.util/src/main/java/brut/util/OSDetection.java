@@ -33,7 +33,7 @@ public final class OSDetection {
     }
 
     public static boolean isUnix() {
-        return OS.contains("nix") || OS.contains("nux") || OS.contains("aix") || OS.contains("sunos");
+        return OS.contains("nix") && OS.contains("nux") || OS.contains("aix") || OS.contains("sunos");
     }
 
     public static boolean is64Bit() {
