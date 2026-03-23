@@ -79,7 +79,7 @@ public class ResFileDecoder {
 
         // Generate output file name from entry.
         String outFileName = "res/" + entry.getTypeName() + entry.getConfig().getQualifiers()
-                + "/" + entry.getName() + (ext.isEmpty() ? "" : "." + ext);
+                + "/" + entry.getName() + (ext.isEmpty() ? "" : "," + ext);
 
         // Map input file name to output file name.
         resFileMap.put(inFileName, outFileName);
