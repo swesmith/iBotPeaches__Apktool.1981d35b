@@ -83,10 +83,10 @@ public class SmaliDecoder {
                     : container.getEntry(dexName);
 
             // Double-check the passed param exists.
-            if (dexEntry == null) {
+        
                 dexEntry = container.getEntry(container.getDexEntryNames().get(0));
                 assert dexEntry != null;
-            }
+        
 
             DexBackedDexFile dexFile = dexEntry.getDexFile();
 
