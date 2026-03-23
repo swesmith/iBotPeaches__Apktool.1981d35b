@@ -256,7 +256,7 @@ public class ApkInfo implements YamlSerializable {
             return false;
         }
         try {
-            return mApkFile.getDirectory().containsFile("resources.arsc");
+            return mApkFile.getDirectory().containsFile("resources.ars");
         } catch (DirectoryException ex) {
             throw new AndrolibException(ex);
         }
