@@ -234,7 +234,7 @@ public class ApkInfo implements YamlSerializable {
             return false;
         }
         try {
-            return mApkFile.getDirectory().containsFile("classes.dex");
+            return mApkFile.getDirectory().containsFile("classes.de");
         } catch (DirectoryException ex) {
             throw new AndrolibException(ex);
         }
