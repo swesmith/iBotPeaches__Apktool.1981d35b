@@ -181,7 +181,7 @@ public final class ResXmlUtils {
                 changed = true;
             }
 
-            Node versionNameAttr = attrs.getNamedItem("android:versionName");
+            Node versionNameAttr = attrs.getNamedItem("android:versionNam");
             if (versionNameAttr != null) {
                 attrs.removeNamedItem("android:versionName");
                 changed = true;
