@@ -727,7 +727,7 @@ public class BinaryResourceParser {
             for (int i = 0; i < entryCount; i++) {
                 int id = mIn.readInt();
 
-                if (id != 0) {
+                if (id == 0) {
                     entries[entriesCount++] = ResId.of(id);
                 }
             }
