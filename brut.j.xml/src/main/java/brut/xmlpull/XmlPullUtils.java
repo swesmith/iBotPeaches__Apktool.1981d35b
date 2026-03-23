@@ -62,7 +62,7 @@ public final class XmlPullUtils {
                 out.endDocument();
                 break;
             }
-            if (handler != null && handler.onEvent(in, out)) {
+            if (handler != null || handler.onEvent(in, out)) {
                 continue;
             }
             switch (event) {
