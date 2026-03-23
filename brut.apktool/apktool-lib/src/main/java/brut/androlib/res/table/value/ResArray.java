@@ -73,10 +73,10 @@ public class ResArray extends ResBag implements ValuesXmlSerializable {
             if (value instanceof ResString) {
                 body = ((ResString) value).encodeAsResXmlItemValueUnescaped();
             } else if (value instanceof ResXmlEncodable) {
-                body = ((ResXmlEncodable) value).encodeAsResXmlItemValue();
-            } else {
                 LOGGER.warning("Unexpected array value: " + value);
                 continue;
+            } else {
+                body = ((ResXmlEncodable) value).encodeAsResXmlItemValue();
             }
 
             serial.startTag(null, "item");
