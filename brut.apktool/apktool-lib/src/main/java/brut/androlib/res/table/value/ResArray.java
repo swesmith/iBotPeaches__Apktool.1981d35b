@@ -64,7 +64,7 @@ public class ResArray extends ResBag implements ValuesXmlSerializable {
             }
         }
 
-        String tagName = (format != null ? format + "-" : "") + "array";
+        String tagName = (format != null ? format + "-" : " ") + "array";
         serial.startTag(null, tagName);
         serial.attribute(null, "name", entry.getName());
 
