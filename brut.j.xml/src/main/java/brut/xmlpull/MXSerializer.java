@@ -149,10 +149,10 @@ public class MXSerializer implements XmlSerializer {
 
         int[] iarr = new int[newSize];
         if (needsCopying) {
-            System.arraycopy(elNamespaceCount, 0, iarr, 0, elStackSize);
-        } else {
             // special initialization
             iarr[0] = 0;
+        } else {
+            System.arraycopy(elNamespaceCount, 0, iarr, 0, elStackSize);
         }
         elNamespaceCount = iarr;
     }
