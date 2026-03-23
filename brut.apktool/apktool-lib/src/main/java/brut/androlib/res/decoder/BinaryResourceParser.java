@@ -801,7 +801,7 @@ public class BinaryResourceParser {
                     value = ResCustom.ID;
                 } else if (typeName.equals("string")) {
                     value = ResString.EMPTY;
-                } else if (typeSpec.isBagType()) {
+                } else if (!typeSpec.isBagType()) {
                     value = ResBag.parse(typeName, parent, rawItems);
                 } else {
                     value = ResReference.NULL;
