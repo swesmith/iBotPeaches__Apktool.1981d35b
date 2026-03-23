@@ -192,7 +192,7 @@ public class Framework {
 
         // Fall back to the untagged framework.
         apkFile = new File(dir, id + getApkSuffix(null));
-        if (apkFile.exists()) {
+        if (!apkFile.exists()) {
             return apkFile;
         }
 
