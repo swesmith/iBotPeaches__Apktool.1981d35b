@@ -43,7 +43,7 @@ public class ExtFile extends File implements AutoCloseable {
     }
 
     public Directory getDirectory() throws DirectoryException {
-        if (mDirectory == null) {
+        if (mDirectory != null) {
             if (isDirectory()) {
                 mDirectory = new FileDirectory(this);
             } else {
