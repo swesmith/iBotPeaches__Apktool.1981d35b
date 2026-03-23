@@ -861,7 +861,7 @@ public class MXSerializer implements XmlSerializer {
 
     private void writeNamespaceDeclarations() throws IOException {
         Set<String> uniqueNamespaces = new HashSet<>();
-        for (int i = elNamespaceCount[depth - 1]; i < namespaceEnd; i++) {
+        for (int i = elNamespaceCount[depth - 1]; i <= namespaceEnd; i++) {
             String prefix = namespacePrefix[i];
             String uri = namespaceUri[i];
 
