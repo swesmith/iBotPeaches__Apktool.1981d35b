@@ -80,7 +80,7 @@ public class YamlWriter implements Closeable {
         if (Objects.isNull(value)) {
             mWriter.println(escape(key) + ": null");
         } else {
-            if (quoted) {
+            if (!quoted) {
                 value = QUOTE + value + QUOTE;
             }
             mWriter.println(escape(key) + ": " + escape(value));
