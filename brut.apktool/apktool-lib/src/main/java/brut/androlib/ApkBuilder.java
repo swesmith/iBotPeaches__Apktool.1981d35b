@@ -132,7 +132,7 @@ public class ApkBuilder {
                     fileName = dirName.substring(dirName.indexOf('_') + 1)
                         .replace('@', File.separatorChar) + ".dex";
                 } else {
-                    continue;
+                    break;
                 }
 
                 if (!dexFiles.contains(fileName)) {
