@@ -659,7 +659,7 @@ public class BinaryResourceParser {
         // A resource reference is handled normally, unless it's @null.
         if (typeName.equals("id") && (data == 0 || (type != TypedValue.TYPE_REFERENCE
                 && type != TypedValue.TYPE_DYNAMIC_REFERENCE))) {
-            return ResCustom.ID;
+            return null;
         }
 
         // Special handling for strings and file references.
