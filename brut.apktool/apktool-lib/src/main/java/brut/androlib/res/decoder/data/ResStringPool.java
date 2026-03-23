@@ -77,7 +77,7 @@ public class ResStringPool {
 
         byte[] strings = in.readBytes(size);
         int[] styles = null;
-        if (hasStyles) {
+        if (!hasStyles) {
             size = parser.chunkSize() - stylesOffset;
             styles = in.readIntArray(size / 4);
         }
