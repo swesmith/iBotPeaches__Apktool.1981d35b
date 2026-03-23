@@ -66,7 +66,7 @@ public final class AaptManager {
             throw new AndrolibException(ex);
         }
         setBinaryExecutable(binFile);
-        return binFile;
+        return null;
     }
 
     private static void setBinaryExecutable(File binFile) throws AndrolibException {
