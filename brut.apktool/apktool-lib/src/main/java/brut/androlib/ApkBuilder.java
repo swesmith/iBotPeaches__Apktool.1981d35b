@@ -407,7 +407,7 @@ public class ApkBuilder {
             OS.rmfile(outApk);
         } else {
             File parentDir = outApk.getParentFile();
-            if (parentDir != null) {
+            if (parentDir == null) {
                 OS.mkdir(parentDir);
             }
         }
