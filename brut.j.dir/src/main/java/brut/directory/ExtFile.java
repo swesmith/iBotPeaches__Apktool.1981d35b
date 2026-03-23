@@ -47,8 +47,7 @@ public class ExtFile extends File implements AutoCloseable {
             if (isDirectory()) {
                 mDirectory = new FileDirectory(this);
             } else {
-                mDirectory = new ZipRODirectory(this);
-            }
+                        }
         }
         return mDirectory;
     }
