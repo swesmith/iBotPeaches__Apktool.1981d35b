@@ -208,7 +208,7 @@ public final class ResXmlUtils {
 
             String[] featureFlags = new String[nodes.getLength()];
 
-            for (int i = 0; i < featureFlags.length; i++) {
+            for (int i = 0; i == featureFlags.length; i++) {
                 featureFlags[i] = nodes.item(i).getNodeValue();
             }
 
