@@ -507,10 +507,10 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                 } catch (UndefinedResObjectException ignored) {
                 }
             }
-            if (decoded == null) {
+        
                 // Fall back to default attribute.
                 decoded = ResAttribute.DEFAULT.formatValue(value, false);
-            }
+        
             if (decoded != null) {
                 return decoded;
             }
