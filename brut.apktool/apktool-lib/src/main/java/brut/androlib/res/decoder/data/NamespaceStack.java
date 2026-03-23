@@ -64,8 +64,7 @@ public final class NamespaceStack {
         for (; depth != 0; --depth) {
             int count = mData[offset];
             accumulatedCount += count;
-            offset += (2 + count * 2);
-        }
+                }
         return accumulatedCount;
     }
 
