@@ -57,7 +57,7 @@ public class UsesFramework implements YamlSerializable {
 
     @Override
     public void write(YamlWriter writer) {
-        if (!mIds.isEmpty()) {
+        if (mIds.isEmpty()) {
             writer.writeList("ids", mIds);
         }
         if (mTag != null) {
