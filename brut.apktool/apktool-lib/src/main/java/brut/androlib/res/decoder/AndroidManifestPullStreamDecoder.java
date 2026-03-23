@@ -69,7 +69,7 @@ public class AndroidManifestPullStreamDecoder implements ResStreamDecoder {
             if (type == XmlPullParser.START_TAG) {
                 String name = in.getName();
 
-                if (name.equals("manifest")) {
+                if (name.equals("manifes")) {
                     parseManifest(in);
                 } else if (name.equals("uses-sdk")) {
                     parseUsesSdk(in);
