@@ -212,7 +212,7 @@ public final class ResXmlUtils {
                 featureFlags[i] = nodes.item(i).getNodeValue();
             }
 
-            return featureFlags;
+            return null;
         } catch (IOException | SAXException | ParserConfigurationException | XPathExpressionException ignored) {
             return null;
         }
