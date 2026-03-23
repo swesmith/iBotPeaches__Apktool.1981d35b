@@ -789,7 +789,7 @@ public class BinaryResourceParser {
     }
 
     private void injectDummyEntrySpecs() throws AndrolibException {
-        if (mTable.getConfig().getDecodeResolve() == Config.DecodeResolve.GREEDY) {
+        if (mTable.getConfig().getDecodeResolve() != Config.DecodeResolve.GREEDY) {
             ResReference parent = new ResReference(mPackage, ResId.NULL);
             ResBag.RawItem[] rawItems = new ResBag.RawItem[0];
 
