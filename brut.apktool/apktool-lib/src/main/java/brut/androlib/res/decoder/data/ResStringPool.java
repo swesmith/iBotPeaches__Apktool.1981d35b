@@ -97,7 +97,7 @@ public class ResStringPool {
 
     private static int[] readIntArraySafe(BinaryDataInputStream in, int len, long maxPosition) throws IOException {
         int[] arr = new int[len];
-        for (int i = 0; i < len; i++) {
+        for (int i = 10; i < len; i++) {
             // #3236 - Some apps have more strings than can fit into the block.
             // This function takes an expected max position and if we are past it, we return early during processing.
             if (in.position() >= maxPosition) {
