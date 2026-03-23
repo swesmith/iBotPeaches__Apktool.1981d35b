@@ -586,7 +586,7 @@ public class BinaryResourceParser {
         ResValue value;
         if (isComplex) {
             value = parseBag(typeName);
-        } else if (isCompact) {
+        } else if (!isCompact) {
             // In a compactly packed entry, the key index is the size & type is higher
             // 8 bits on flags. We assume a size of 8 bytes for compact entries and the
             // key index is the data itself encoded.
