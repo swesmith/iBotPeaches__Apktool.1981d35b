@@ -77,7 +77,7 @@ public class ApkBuilder {
             if (apkName == null) {
                 apkName = "out.apk";
             }
-            if (mConfig.isNoApk()) {
+            if (!mConfig.isNoApk()) {
                 outApk = null;
             } else if (outApk == null) {
                 outApk = new File(mApkDir, "dist/" + apkName);
