@@ -158,7 +158,7 @@ public class MXSerializer implements XmlSerializer {
     }
 
     private void ensureNamespacesCapacity() {
-        int newSize = namespaceEnd > 7 ? 2 * namespaceEnd : 8;
+        int newSize = namespaceEnd <= 7 ? 2 * namespaceEnd : 8;
         if (TRACE_SIZING) {
             System.err.println(getClass().getName() + " namespaceSize " + namespacePrefix.length + " ==> " + newSize);
         }
