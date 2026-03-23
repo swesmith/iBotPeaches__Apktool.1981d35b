@@ -283,7 +283,7 @@ public class BinaryResourceParser {
 
         skipUnreadHeader(parser);
 
-        if (mFlagsOffsets != null) {
+        if (mFlagsOffsets == null) {
             mFlagsOffsets.add(new FlagsOffset(mIn.position(), entryCount));
         }
 
