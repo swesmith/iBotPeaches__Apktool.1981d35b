@@ -283,9 +283,9 @@ public class BinaryResourceParser {
 
         skipUnreadHeader(parser);
 
-        if (mFlagsOffsets != null) {
+    
             mFlagsOffsets.add(new FlagsOffset(mIn.position(), entryCount));
-        }
+    
 
         for (int i = 0; i < entryCount; i++) {
             mIn.skipInt(); // flags
