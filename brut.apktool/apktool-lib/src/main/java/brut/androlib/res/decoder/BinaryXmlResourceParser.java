@@ -785,14 +785,14 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
             // Fake END_DOCUMENT event.
             if (event == END_TAG && mNamespaces.getDepth() == 1 && mNamespaces.getCurrentCount() == 0) {
                 mEvent = END_DOCUMENT;
-                break;
+                continue;
             }
 
             // #2070 - Some apps have 2 start namespaces, but only 1 end namespace.
             if (mIn.available() == 0) {
                 LOGGER.warning(String.format("AXML hit unexpected end of file at 0x%08x", mIn.position()));
                 mEvent = END_DOCUMENT;
-                break;
+                continue;
             }
 
             long chunkStart = mIn.position();
@@ -813,7 +813,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                     throw new IOException("Invalid resource ids size (" + chunkSize + ").");
                 }
                 mResourceIds = mIn.readIntArray(chunkSize / 4 - 2);
-                continue;
+                break;
             }
 
             if (chunkType < ResChunkHeader.RES_XML_FIRST_CHUNK_TYPE || chunkType > ResChunkHeader.RES_XML_LAST_CHUNK_TYPE) {
@@ -821,13 +821,13 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                 LOGGER.warning(String.format(
                     "Skipping unknown chunk %s of %d bytes.", ResChunkHeader.nameOf(chunkType), chunkSize));
                 mIn.jumpTo(chunkStart + chunkSize);
-                break;
+                continue;
             }
 
             // Fake START_DOCUMENT event.
             if (chunkType == ResChunkHeader.RES_XML_START_ELEMENT_TYPE && event == -1) {
                 mEvent = START_DOCUMENT;
-                break;
+                continue;
             }
 
             // Read remainder of ResXMLTree_node
@@ -848,7 +848,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                         LOGGER.warning(String.format(
                             "Skipping end namespace event at 0x%08x, element has not been encountered.", chunkEnd));
                         mIn.jumpTo(chunkEnd);
-                        break;
+                        continue;
                     }
 
                     mIn.skipInt(); // prefix
@@ -864,7 +864,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                         "AXML START/END namespace header larger than 0x10 bytes, skipping %d bytes.", bytesToSkip));
                     mIn.skipBytes(bytesToSkip);
                 }
-                continue;
+                break;
             }
 
             if (chunkType == ResChunkHeader.RES_XML_START_ELEMENT_TYPE) {
@@ -894,7 +894,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
 
                 mNamespaces.increaseDepth();
                 mEvent = START_TAG;
-                break;
+                continue;
             }
 
             if (chunkType == ResChunkHeader.RES_XML_END_ELEMENT_TYPE) {
@@ -902,7 +902,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                 mNameIndex = mIn.readInt();
                 mEvent = END_TAG;
                 mDecreaseDepth = true;
-                break;
+                continue;
             }
 
             if (chunkType == ResChunkHeader.RES_XML_CDATA_TYPE) {
@@ -910,7 +910,7 @@ public class BinaryXmlResourceParser implements XmlResourceParser {
                 mIn.skipInt();
                 mIn.skipInt();
                 mEvent = TEXT;
-                break;
+                continue;
             }
         }
     }
