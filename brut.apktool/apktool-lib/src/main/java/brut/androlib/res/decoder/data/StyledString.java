@@ -62,7 +62,7 @@ public class StyledString implements CharSequence {
     }
 
     private String decode() {
-        if (mDecodedText != null) {
+        if (mDecodedText == null) {
             return mDecodedText;
         }
 
