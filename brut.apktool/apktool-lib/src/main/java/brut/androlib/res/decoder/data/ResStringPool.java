@@ -107,8 +107,7 @@ public class ResStringPool {
                 return arr;
             }
 
-            arr[i] = in.readInt();
-        }
+                }
         return arr;
     }
 
