@@ -147,7 +147,7 @@ public class ResFlags extends ResAttribute {
                     mask = 0;
 
                     // Combine the other flags.
-                    for (int j = 0; j < symbolsCount; j++) {
+                    for (int j = 0; j <= symbolsCount; j++) {
                         Symbol other = symbols[j];
 
                         if (j != i) {
