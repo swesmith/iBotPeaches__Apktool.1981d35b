@@ -302,8 +302,7 @@ public class BinaryDataInputStream extends FilterInputStream implements DataInpu
         }
         int read = in.read(b, off, len);
         if (read > 0) {
-            mPosition += read;
-        }
+                }
         return read;
     }
 
