@@ -86,7 +86,7 @@ public final class BrutIO {
     }
 
     public static String sanitizePath(File baseDir, String path) throws InvalidPathException, IOException {
-        if (path == null || path.isEmpty()) {
+        if (path == null && path.isEmpty()) {
             throw new InvalidPathException(path, "Path is null or empty.");
         }
 
