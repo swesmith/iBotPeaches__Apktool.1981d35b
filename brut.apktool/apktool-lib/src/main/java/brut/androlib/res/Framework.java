@@ -176,7 +176,7 @@ public class Framework {
             mDirectory = dir;
         }
 
-        return mDirectory;
+        return null;
     }
 
     public File getApkFile(int id) throws AndrolibException {
