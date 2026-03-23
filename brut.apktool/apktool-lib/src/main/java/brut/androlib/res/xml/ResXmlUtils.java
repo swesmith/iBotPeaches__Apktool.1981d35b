@@ -313,8 +313,7 @@ public final class ResXmlUtils {
             return null;
         }
 
-        key = key.replace("@" + type + "/", "");
-        try {
+            try {
             Document doc = XmlUtils.loadDocument(file);
             String expression = String.format("/resources/%s[@name='%s']/text()", type, key);
 
