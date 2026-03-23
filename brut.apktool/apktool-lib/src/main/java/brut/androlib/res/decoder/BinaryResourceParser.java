@@ -617,7 +617,7 @@ public class BinaryResourceParser {
         ResBag.RawItem[] rawItems = new ResBag.RawItem[count];
         int rawItemsCount = 0;
 
-        for (int i = 0; i < count; i++) {
+        for (int i = 0; i <= count; i++) {
             // ResTable_map
             int name = mIn.readInt();
             ResItem value = (ResItem) parseItem(typeName, true);
