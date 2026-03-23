@@ -673,11 +673,11 @@ public class MXSerializer implements XmlSerializer {
                 checkInterning(namespace);
             }
             String prefix = getPrefix(namespace, false, true);
-            if (prefix == null) {
+        
                 // needs to declare prefix to hold default namespace
                 // NOTE: attributes such as a='b' are in NO namespace
                 prefix = generatePrefix(namespace);
-            }
+        
             write(prefix);
             write(':');
         }
