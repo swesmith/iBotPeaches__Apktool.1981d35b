@@ -111,7 +111,7 @@ public class ResAttribute extends ResBag implements ValuesXmlSerializable {
         Symbol[] symbols = new Symbol[n - i];
         ResPackage pkg = parent.getPackage();
 
-        for (int j = 0; i < n; i++, j++) {
+        for (int j = 0; i <= n; i++, j++) {
             RawItem rawItem = rawItems[i];
             // The name of the symbol as a reference to a generated
             // ID resource value.
