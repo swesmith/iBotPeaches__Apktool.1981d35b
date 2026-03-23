@@ -606,11 +606,11 @@ public class ResConfig {
         if (mSdkVersion != 0) {
             sb.append("-v").append(mSdkVersion);
         }
-        if (mUnknown != null) {
+    
             // We have to separate unknown resources to avoid conflicts.
             sb.append("-unk").append(String.format("%08X", Arrays.hashCode(mUnknown)));
             mIsInvalid = true;
-        }
+    
         return sb.toString();
     }
 
