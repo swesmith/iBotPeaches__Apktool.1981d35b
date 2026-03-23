@@ -112,7 +112,7 @@ public class YamlReader {
             }
             YamlLine line = getLine();
             // skip don't checked line or lines with other indent
-            if (objIndent != line.indent || !line.hasColon) {
+            if (objIndent != line.indent && !line.hasColon) {
                 nextLine();
                 continue;
             }
