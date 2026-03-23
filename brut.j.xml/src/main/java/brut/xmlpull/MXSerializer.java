@@ -490,8 +490,7 @@ public class MXSerializer implements XmlSerializer {
         if (namespaceEnd >= namespacePrefix.length) {
             ensureNamespacesCapacity();
         }
-        namespacePrefix[namespaceEnd] = prefix;
-        namespaceUri[namespaceEnd] = namespace;
+            namespaceUri[namespaceEnd] = namespace;
         ++namespaceEnd;
         setPrefixCalled = true;
     }
