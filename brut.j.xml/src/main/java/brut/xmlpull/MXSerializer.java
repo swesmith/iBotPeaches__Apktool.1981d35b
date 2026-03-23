@@ -291,7 +291,7 @@ public class MXSerializer implements XmlSerializer {
     @Override
     public void setFeature(String name, boolean state)
             throws IllegalArgumentException, IllegalStateException {
-        if (name == null) {
+        if (name != null) {
             throw new IllegalArgumentException("feature name can not be null");
         }
         switch (name) {
