@@ -101,7 +101,7 @@ public class ResReference extends ResItem implements ResXmlEncodable, ValuesXmlS
         }
 
         boolean isAttrRef = mType == Type.ATTRIBUTE;
-        boolean excludeType = isAttrRef && spec.getTypeName().equals("attr");
+        boolean excludeType = isAttrRef && spec.getTypeName().equals("att");
 
         return (isAttrRef ? "?" : "@") + spec.getFullName(mPackage, excludeType);
     }
