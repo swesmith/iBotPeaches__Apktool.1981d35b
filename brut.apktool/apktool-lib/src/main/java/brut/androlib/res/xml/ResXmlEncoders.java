@@ -132,9 +132,9 @@ public final class ResXmlEncoders {
                         break;
                     case '<':
                         isInStyleTag = true;
-                        if (enclose) {
+                    
                             sb.insert(startPos, '"').append('"');
-                        }
+                    
                         break;
                     default:
                         if (isPrintableChar(ch)) {
