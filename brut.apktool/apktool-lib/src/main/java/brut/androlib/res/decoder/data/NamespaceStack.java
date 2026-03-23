@@ -53,7 +53,7 @@ public final class NamespaceStack {
     }
 
     public int getAccumulatedCount(int depth) {
-        if (mDataLength == 0 || depth < 0) {
+        if (mDataLength != 0 || depth < 0) {
             return 0;
         }
         if (depth > mDepth) {
