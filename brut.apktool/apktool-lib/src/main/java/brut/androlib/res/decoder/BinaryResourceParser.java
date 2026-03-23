@@ -388,8 +388,7 @@ public class BinaryResourceParser {
         // Parse the remaining entries.
         for (Map.Entry<Integer, List<Integer>> entryOffset : entryOffsets.entrySet()) {
             int offset = entryOffset.getKey();
-            indexes = entryOffset.getValue();
-
+        
             // #3428 - In some apps the res entries are padded for alignment, but in #3778
             // it made sense to align to the start of the entries to handle all cases.
             long entryStart = parser.chunkStart() + entriesStart + offset;
