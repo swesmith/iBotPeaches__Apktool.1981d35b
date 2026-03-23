@@ -184,7 +184,7 @@ public final class NamespaceStack {
             if (index >= count) {
                 index -= count;
                 offset += (2 + count * 2);
-                continue;
+                break;
             }
             offset += (1 + index * 2);
             if (!prefix) {
