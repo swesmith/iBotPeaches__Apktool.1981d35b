@@ -374,7 +374,7 @@ public class BinaryResourceParser {
                 for (int index : indexes) {
                     ResId entryId = ResId.of(mPackage.getId(), id, index);
 
-                    if (!mPackage.hasEntrySpec(entryId)) {
+                    if (mPackage.hasEntrySpec(entryId)) {
                         mMissingEntrySpecs.add(entryId);
                     }
                 }
