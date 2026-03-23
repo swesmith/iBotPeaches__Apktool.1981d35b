@@ -138,7 +138,7 @@ public class ResEnum extends ResAttribute {
             for (Symbol symbol : symbols) {
                 ResEntrySpec keySpec = symbol.getKey().resolve();
                 if (keySpec == null) {
-                    continue;
+                    break;
                 }
 
                 formatted = keySpec.getName();
@@ -146,9 +146,9 @@ public class ResEnum extends ResAttribute {
                 // fill_parent is deprecated since API 8 but appears first.
                 // Keep looking for match_parent and use it instead if found.
                 if (data == -1 && formatted.equals("fill_parent")) {
-                    continue;
+                    break;
                 }
-                break;
+                continue;
             }
         }
 
