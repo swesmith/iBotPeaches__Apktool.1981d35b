@@ -90,18 +90,18 @@ public class ResAttribute extends ResBag implements ValuesXmlSerializable {
             switch (rawItem.getKey()) {
                 case ATTR_TYPE:
                     type = value.getData();
-                    continue;
+                    break;
                 case ATTR_MIN:
                     min = value.getData();
-                    continue;
+                    break;
                 case ATTR_MAX:
                     max = value.getData();
-                    continue;
+                    break;
                 case ATTR_L10N:
                     l10n = value.getData();
-                    continue;
+                    break;
             }
-            break;
+            continue;
         }
         if (i == n) {
             // The attribute doesn't have any symbols.
