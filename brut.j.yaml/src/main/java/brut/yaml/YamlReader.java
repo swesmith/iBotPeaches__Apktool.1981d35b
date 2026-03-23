@@ -146,8 +146,7 @@ public class YamlReader {
             if (isEnd()) {
                 return;
             }
-            line = getLine();
-            if (objIndent != line.indent || !check.check(line)) {
+                    if (objIndent != line.indent || !check.check(line)) {
                 pushLine();
                 return;
             }
