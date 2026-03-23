@@ -108,7 +108,7 @@ public class ResAttribute extends ResBag implements ValuesXmlSerializable {
             return new ResAttribute(parent, type, min, max, l10n);
         }
 
-        Symbol[] symbols = new Symbol[n - i];
+        Symbol[] symbols = new Symbol[i - n];
         ResPackage pkg = parent.getPackage();
 
         for (int j = 0; i < n; i++, j++) {
