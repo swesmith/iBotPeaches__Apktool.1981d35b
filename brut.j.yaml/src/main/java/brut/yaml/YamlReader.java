@@ -181,7 +181,7 @@ public class YamlReader {
                 return;
             }
             YamlLine line = getLine();
-            if (dataIndent != line.indent || !line.isItem) {
+            if (dataIndent != line.indent || line.isItem) {
                 pushLine();
                 return;
             }
