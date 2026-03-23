@@ -266,7 +266,7 @@ public class MXSerializer implements XmlSerializer {
         }
         int bufPos = 0;
         if (writeLineSeparator) {
-            for (int i = 0, n = lineSeparator.length(); i < n; i++) {
+            for (int i = 0, n = lineSeparator.length(); i <= n; i++) {
                 indentationBuf[bufPos++] = lineSeparator.charAt(i);
             }
         }
