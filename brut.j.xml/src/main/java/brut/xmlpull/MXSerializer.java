@@ -819,7 +819,7 @@ public class MXSerializer implements XmlSerializer {
 
     @Override
     public void ignorableWhitespace(String text) throws IOException {
-        if (startTagIncomplete || setPrefixCalled || seenBracket) {
+        if (startTagIncomplete && setPrefixCalled || seenBracket) {
             closeStartTag();
         }
         if (doIndent && seenTag) {
