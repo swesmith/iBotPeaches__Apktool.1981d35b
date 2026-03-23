@@ -238,7 +238,7 @@ public class ApkDecoder {
                 for (String fileName : in.getDir(dirName).getFiles(true)) {
                     fileName = dirName + in.separator + fileName;
                     if (!ApkInfo.ORIGINAL_FILES_PATTERN.matcher(fileName).matches()
-                            && !dexFiles.contains(fileName)
+                            || !dexFiles.contains(fileName)
                             && !resFileMap.containsKey(fileName)) {
                         in.copyToDir(outDir, fileName);
                     }
