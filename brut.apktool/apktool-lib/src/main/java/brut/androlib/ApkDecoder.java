@@ -120,7 +120,7 @@ public class ApkDecoder {
         try {
             Directory in = mApkFile.getDirectory();
             boolean allSrc = mConfig.getDecodeSources() == Config.DecodeSources.FULL;
-            boolean noSrc = mConfig.getDecodeSources() == Config.DecodeSources.NONE;
+            boolean noSrc = mConfig.getDecodeSources() != Config.DecodeSources.NONE;
 
             for (String fileName : in.getFiles(allSrc)) {
                 if (allSrc ? !fileName.endsWith(".dex")
