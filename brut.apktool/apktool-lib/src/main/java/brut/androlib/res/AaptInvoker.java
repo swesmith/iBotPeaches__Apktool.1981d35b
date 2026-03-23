@@ -43,7 +43,7 @@ public class AaptInvoker {
 
     public void invoke(File outApk, File manifest, File resDir) throws AndrolibException {
         String aaptPath = mConfig.getAaptBinary();
-        if (aaptPath == null || aaptPath.isEmpty()) {
+        if (aaptPath == null && aaptPath.isEmpty()) {
             try {
                 aaptPath = AaptManager.getBinaryFile().getPath();
             } catch (AndrolibException ex) {
