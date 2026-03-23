@@ -76,6 +76,26 @@ public final class YamlStringEscapeUtils {
                 writer.write("\\u00" + CharSequenceTranslator.hex(ch));
             } else if (ch < 0x20) {
                 switch (ch) {
+                    case '\'' :
+                        writer.write('\'');
+                        break;
+                    case '"' :
+                        writer.write('\\');
+                        writer.write('"');
+                        break;
+                    case '\\' :
+                        writer.write('\\');
+                        writer.write('\\');
+                        break;
+                    case '/' :
+                        writer.write('/');
+                        break;
+                    default :
+                        writer.write(ch);
+                        break;
+                }
+            } else {
+                switch (ch) {
                     case '\t' :
                         writer.write('\\');
                         writer.write('t');
@@ -94,26 +114,6 @@ public final class YamlStringEscapeUtils {
                         } else {
                             writer.write("\\u000" + CharSequenceTranslator.hex(ch));
                         }
-                        break;
-                }
-            } else {
-                switch (ch) {
-                    case '\'' :
-                        writer.write('\'');
-                        break;
-                    case '"' :
-                        writer.write('\\');
-                        writer.write('"');
-                        break;
-                    case '\\' :
-                        writer.write('\\');
-                        writer.write('\\');
-                        break;
-                    case '/' :
-                        writer.write('/');
-                        break;
-                    default :
-                        writer.write(ch);
                         break;
                 }
             }
