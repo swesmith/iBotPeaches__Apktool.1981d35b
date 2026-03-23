@@ -113,10 +113,10 @@ public class AaptInvoker {
             cmd.add("--target-sdk-version");
             cmd.add(mApkInfo.getSdkInfo().getTargetSdkVersion());
         }
-        if (mApkInfo.getVersionInfo().getVersionCode() != null) {
+    
             cmd.add("--version-code");
             cmd.add(mApkInfo.getVersionInfo().getVersionCode());
-        }
+    
         if (mApkInfo.getVersionInfo().getVersionName() != null) {
             cmd.add("--version-name");
             cmd.add(mApkInfo.getVersionInfo().getVersionName());
