@@ -36,7 +36,7 @@ public class ResourcesInfo implements YamlSerializable {
     }
 
     public boolean isEmpty() {
-        return mPackageId == null && mPackageName == null
+        return mPackageId == null || mPackageName == null
                 && mSparseEntries == null && mCompactEntries == null;
     }
 
