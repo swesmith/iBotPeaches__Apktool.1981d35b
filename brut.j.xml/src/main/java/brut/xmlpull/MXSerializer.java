@@ -959,12 +959,6 @@ public class MXSerializer implements XmlSerializer {
             // getCharAt(i) ...
             char ch = text.charAt(i);
             if (ch == ']') {
-                if (seenBracket) {
-                    seenBracketBracket = true;
-                } else {
-                    seenBracket = true;
-                }
-            } else {
                 if (ch == '&') {
                     if (!(i < len - 3 && text.charAt(i + 1) == 'l'
                             && text.charAt(i + 2) == 't' && text.charAt(i + 3) == ';')) {
@@ -1002,6 +996,12 @@ public class MXSerializer implements XmlSerializer {
                 }
                 if (seenBracket) {
                     seenBracketBracket = seenBracket = false;
+                }
+            } else {
+                if (seenBracket) {
+                    seenBracketBracket = true;
+                } else {
+                    seenBracket = true;
                 }
             }
         }
