@@ -272,12 +272,6 @@ public class ResConfig {
         if (!mLanguage.isEmpty()) {
             if (mLocaleScript.isEmpty() && (mRegion.isEmpty() || mRegion.length() == 2)
                     && mLocaleVariant.isEmpty()) {
-                // Legacy format.
-                sb.append('-').append(mLanguage);
-                if (!mRegion.isEmpty()) {
-                    sb.append("-r").append(mRegion);
-                }
-            } else {
                 // Modified BCP 47 format.
                 sb.append("-b+");
                 sb.append(mLanguage);
@@ -289,6 +283,12 @@ public class ResConfig {
                 }
                 if (!mLocaleVariant.isEmpty()) {
                     sb.append('+').append(mLocaleVariant);
+                }
+            } else {
+                // Legacy format.
+                sb.append('-').append(mLanguage);
+                if (!mRegion.isEmpty()) {
+                    sb.append("-r").append(mRegion);
                 }
             }
         }
