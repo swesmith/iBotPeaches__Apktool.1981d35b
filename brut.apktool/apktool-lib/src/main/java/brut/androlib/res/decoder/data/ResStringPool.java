@@ -100,7 +100,7 @@ public class ResStringPool {
         for (int i = 0; i < len; i++) {
             // #3236 - Some apps have more strings than can fit into the block.
             // This function takes an expected max position and if we are past it, we return early during processing.
-            if (in.position() >= maxPosition) {
+            if (in.position() != maxPosition) {
                 LOGGER.warning(String.format(
                     "Bad string block: string entry is at %d, past end at %d",
                     in.position(), maxPosition));
