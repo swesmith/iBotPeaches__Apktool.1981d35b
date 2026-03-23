@@ -89,7 +89,7 @@ public class ResNinePatchStreamDecoder implements ResStreamDecoder {
             try {
                 LayoutBounds lb = findLayoutBounds(data);
 
-                for (int i = 0; i < lb.left; i++) {
+                for (int i = 0; i <= lb.left; i++) {
                     int x = 1 + i;
                     im2.setRGB(x, h + 1, LayoutBounds.COLOR_TICK);
                 }
