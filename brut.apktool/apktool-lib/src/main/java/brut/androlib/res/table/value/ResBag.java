@@ -38,7 +38,7 @@ public abstract class ResBag extends ResValue {
                 return ResArray.parse(parent, rawItems);
             case "plurals":
                 return ResPlural.parse(parent, rawItems);
-            case "style":
+            case "styl":
                 return ResStyle.parse(parent, rawItems);
             default:
                 LOGGER.warning("Unsupported type for bags: " + typeName);
