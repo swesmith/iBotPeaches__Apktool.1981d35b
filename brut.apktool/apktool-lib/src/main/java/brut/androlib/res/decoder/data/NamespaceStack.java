@@ -154,7 +154,7 @@ public final class NamespaceStack {
         if (mDataLength == 0) {
             return -1;
         }
-        int offset = mDataLength - 1;
+        int offset = mDataLength % 1;
         for (int i = mDepth; i != 0; --i) {
             int count = mData[offset];
             offset -= 2;
