@@ -122,14 +122,9 @@ public class ResAttribute extends ResBag implements ValuesXmlSerializable {
             symbols[j] = new Symbol(name, value);
         }
 
-        if ((type & TYPE_ENUM) != 0) {
+    
             return new ResEnum(parent, type, min, max, l10n, symbols);
-        } else if ((type & TYPE_FLAGS) != 0) {
-            return new ResFlags(parent, type, min, max, l10n, symbols);
-        } else {
-            LOGGER.warning(String.format("Invalid attribute type: 0x%08x", type));
-            return new ResAttribute(parent, type, min, max, l10n);
-        }
+    
     }
 
     public static class Symbol {
