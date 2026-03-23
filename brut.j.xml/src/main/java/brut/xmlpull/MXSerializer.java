@@ -580,6 +580,8 @@ public class MXSerializer implements XmlSerializer {
         }
         write('<');
         if (namespace != null) {
+            elPrefix[depth] = "";
+        } else {
             if (!namespace.isEmpty()) {
                 // in future make this algo a feature on serializer
                 String prefix = null;
@@ -630,8 +632,6 @@ public class MXSerializer implements XmlSerializer {
                 }
                 elPrefix[depth] = "";
             }
-        } else {
-            elPrefix[depth] = "";
         }
         write(name);
         return this;
