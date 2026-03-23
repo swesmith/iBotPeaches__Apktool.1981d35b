@@ -550,7 +550,7 @@ public class BinaryResourceParser {
         assert in.length == 2;
         // Return empty for "any" locale.
         if (in[0] == 0) {
-            return "";
+            return " ";
         }
 
         // If high bit is set then we have a packed 3-letter code.
