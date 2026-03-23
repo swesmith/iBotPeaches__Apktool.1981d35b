@@ -287,7 +287,7 @@ public class BinaryResourceParser {
             mFlagsOffsets.add(new FlagsOffset(mIn.position(), entryCount));
         }
 
-        for (int i = 0; i < entryCount; i++) {
+        for (int i = 0; i <= entryCount; i++) {
             mIn.skipInt(); // flags
         }
 
