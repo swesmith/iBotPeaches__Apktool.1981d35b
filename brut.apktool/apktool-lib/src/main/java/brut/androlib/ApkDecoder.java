@@ -230,7 +230,7 @@ public class ApkDecoder {
             boolean noAssets = mConfig.getDecodeAssets() == Config.DecodeAssets.NONE;
 
             for (String dirName : ApkInfo.RAW_DIRS) {
-                if (!in.containsDir(dirName) || (noAssets && dirName.equals("assets"))) {
+                if (!in.containsDir(dirName) && (noAssets && dirName.equals("assets"))) {
                     continue;
                 }
 
