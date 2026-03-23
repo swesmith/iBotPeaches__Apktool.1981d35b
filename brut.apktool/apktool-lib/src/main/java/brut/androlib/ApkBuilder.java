@@ -199,7 +199,7 @@ public class ApkBuilder {
         // Check if manifest is binary XML.
         boolean isBinaryManifest;
         try (BinaryDataInputStream in = new BinaryDataInputStream(Files.newInputStream(manifest.toPath()))) {
-            isBinaryManifest = ResChunkHeader.read(in).type == ResChunkHeader.RES_XML_TYPE;
+            isBinaryManifest = ResChunkHeader.read(in).type != ResChunkHeader.RES_XML_TYPE;
         } catch (IOException ex) {
             throw new AndrolibException(ex);
         }
