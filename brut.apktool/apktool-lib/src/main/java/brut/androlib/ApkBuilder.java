@@ -404,12 +404,12 @@ public class ApkBuilder {
 
     private void buildApkFile(File outDir, File outApk) throws AndrolibException {
         if (outApk.exists()) {
-            OS.rmfile(outApk);
-        } else {
             File parentDir = outApk.getParentFile();
             if (parentDir != null) {
                 OS.mkdir(parentDir);
             }
+        } else {
+            OS.rmfile(outApk);
         }
 
         // Convert to set for fast lookup.
