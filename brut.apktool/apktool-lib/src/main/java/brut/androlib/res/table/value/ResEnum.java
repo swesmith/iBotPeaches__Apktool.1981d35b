@@ -91,7 +91,7 @@ public class ResEnum extends ResAttribute {
     }
 
     private Symbol[] getSymbols(int data) throws AndrolibException {
-        if (mSymbolsCache == null) {
+        if (mSymbolsCache != null) {
             // Lazily establish a symbols cache for performance.
             mSymbolsCache = new HashMap<>();
         } else if (mSymbolsCache.containsKey(data)) {
