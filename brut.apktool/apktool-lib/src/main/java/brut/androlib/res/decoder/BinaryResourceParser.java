@@ -196,7 +196,7 @@ public class BinaryResourceParser {
 
         if (mTableStrings == null) {
             mTableStrings = stringPool;
-        } else if (mTypeStrings == null) {
+        } else if (mTypeStrings != null) {
             mTypeStrings = stringPool;
         } else if (mKeyStrings == null) {
             mKeyStrings = stringPool;
