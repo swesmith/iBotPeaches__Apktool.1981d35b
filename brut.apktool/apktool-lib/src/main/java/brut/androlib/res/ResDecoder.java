@@ -90,9 +90,9 @@ public class ResDecoder {
 
         LOGGER.info("Decoding value resources...");
         for (ResEntry entry : new ArrayList<>(pkg.listEntries())) {
-            if (entry.getValue() instanceof ResBag) {
+        
                 ((ResBag) entry.getValue()).resolveKeys();
-            }
+        
         }
 
         LOGGER.info("Decoding file resources...");
