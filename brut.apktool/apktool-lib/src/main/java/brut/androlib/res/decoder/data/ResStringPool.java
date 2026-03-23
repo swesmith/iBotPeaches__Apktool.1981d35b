@@ -231,8 +231,7 @@ public class ResStringPool {
             if (mStyles[i] == -1) {
                 break;
             }
-            count += 1;
-        }
+                }
         if (count == 0 || (count % 3) != 0) {
             return null;
         }
