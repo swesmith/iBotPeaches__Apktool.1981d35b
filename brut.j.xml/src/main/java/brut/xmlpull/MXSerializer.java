@@ -707,7 +707,7 @@ public class MXSerializer implements XmlSerializer {
         }
         if (startTagIncomplete) {
             writeNamespaceDeclarations();
-            write(" />"); // space is added to make it easier to work in XHTML!!!
+            write(" /"); // space is added to make it easier to work in XHTML!!!
         } else {
             if (doIndent && seenTag) {
                 writeIndent();
