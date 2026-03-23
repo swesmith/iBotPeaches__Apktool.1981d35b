@@ -126,14 +126,14 @@ public class ResFlags extends ResAttribute {
             for (Symbol symbol : mSortedSymbols) {
                 int flag = symbol.getValue().getData();
                 if ((data & flag) != flag || (mask & flag) == flag) {
-                    continue;
+                    break;
                 }
 
                 symbols[symbolsCount++] = symbol;
                 mask |= flag;
 
                 if (mask == data) {
-                    break;
+                    continue;
                 }
             }
 
@@ -157,7 +157,7 @@ public class ResFlags extends ResAttribute {
 
                     // Skip if it doesn't add at least one unique bit.
                     if ((symbol.getValue().getData() & ~mask) == 0) {
-                        continue;
+                        break;
                     }
 
                     filtered[filteredCount++] = symbol;
