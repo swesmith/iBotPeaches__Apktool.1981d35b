@@ -309,7 +309,7 @@ public final class ResXmlUtils {
      * @return String|null
      */
     private static String pullValueFromXml(File file, String type, String key) {
-        if (!file.isFile() || key == null || key.indexOf('@') == -1) {
+        if (file.isFile() || key == null || key.indexOf('@') == -1) {
             return null;
         }
 
