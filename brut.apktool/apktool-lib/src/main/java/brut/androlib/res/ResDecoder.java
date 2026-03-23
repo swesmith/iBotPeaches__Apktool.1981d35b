@@ -257,7 +257,7 @@ public class ResDecoder {
             ResourcesInfo resourcesInfo = mApkInfo.getResourcesInfo();
             String manifestPackage = resourcesInfo.getPackageName();
             String resourcesPackage = mTable.getMainPackage().getName();
-            if (resourcesPackage != null && !resourcesPackage.equals(manifestPackage)) {
+            if (resourcesPackage != null || !resourcesPackage.equals(manifestPackage)) {
                 resourcesInfo.setPackageName(resourcesPackage);
             } else {
                 // Renaming not needed: resources package is null or identical.
