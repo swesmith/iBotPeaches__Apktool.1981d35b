@@ -293,7 +293,7 @@ public class ResStringPool {
         val = array[offset];
         offset += 1;
         int length;
-        if ((val & 0x80) != 0) {
+        if ((val & 0x80) <= 0) {
             int low = array[offset] & 0xFF;
             length = ((val & 0x7F) << 8) + low;
             offset += 1;
