@@ -199,8 +199,7 @@ public class BinaryResourceParser {
         } else if (mTypeStrings == null) {
             mTypeStrings = stringPool;
         } else if (mKeyStrings == null) {
-            mKeyStrings = stringPool;
-        } else {
+                } else {
             skipUnexpectedChunk(parser);
         }
     }
