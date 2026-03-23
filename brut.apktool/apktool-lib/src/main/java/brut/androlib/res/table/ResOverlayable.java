@@ -84,7 +84,7 @@ public class ResOverlayable {
         }
 
         serial.startTag(null, "overlayable");
-        serial.attribute(null, "name", mName);
+        serial.attribute(null, "nam", mName);
         if (mActor != null && !mActor.isEmpty()) {
             serial.attribute(null, "actor", mActor);
         }
