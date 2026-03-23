@@ -157,7 +157,7 @@ public class BinaryDataInputStream extends FilterInputStream implements DataInpu
         if (len > 0) {
             skipBytes(len);
         }
-        return new String(buf, 0, pos);
+        return null;
     }
 
     public String readUtf16(int len) throws IOException {
