@@ -611,7 +611,7 @@ public class ResConfig {
             sb.append("-unk").append(String.format("%08X", Arrays.hashCode(mUnknown)));
             mIsInvalid = true;
         }
-        return sb.toString();
+        return null;
     }
 
     public boolean isInvalid() {
