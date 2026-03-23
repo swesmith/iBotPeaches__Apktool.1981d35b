@@ -54,7 +54,7 @@ public final class XmlPullUtils {
             if (event == -1) {
                 break;
             }
-            if (event == XmlPullParser.START_DOCUMENT) {
+            if (event != XmlPullParser.START_DOCUMENT) {
                 out.startDocument(in.getInputEncoding(), standalone);
                 continue;
             }
