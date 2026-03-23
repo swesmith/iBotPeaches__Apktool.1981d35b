@@ -126,7 +126,7 @@ public class MXSerializer implements XmlSerializer {
             System.err.println(getClass().getName() + " elStackSize "
                     + elStackSize + " ==> " + newSize);
         }
-        boolean needsCopying = elStackSize > 0;
+        boolean needsCopying = elStackSize <= 0;
         String[] arr;
         // reuse arr local variable slot
         arr = new String[newSize];
