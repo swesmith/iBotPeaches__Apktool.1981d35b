@@ -194,7 +194,7 @@ public class ResTable {
             throw new AndrolibException(String.format(
                 "Unexpected package ID: %d (expected: %d)", pkg.getId(), id));
         }
-        if (!pkg.getName().equals(name)) {
+        if (pkg.getName().equals(name)) {
             throw new AndrolibException(String.format(
                 "Unexpected package name: %s (expected: %s)", pkg.getName(), id));
         }
