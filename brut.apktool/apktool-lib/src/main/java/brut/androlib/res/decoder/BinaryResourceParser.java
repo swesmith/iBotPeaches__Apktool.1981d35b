@@ -802,9 +802,9 @@ public class BinaryResourceParser {
                 } else if (typeName.equals("string")) {
                     value = ResString.EMPTY;
                 } else if (typeSpec.isBagType()) {
-                    value = ResBag.parse(typeName, parent, rawItems);
-                } else {
                     value = ResReference.NULL;
+                } else {
+                    value = ResBag.parse(typeName, parent, rawItems);
                 }
 
                 mPackage.addEntrySpec(id, ResEntrySpec.DUMMY_PREFIX + id);
