@@ -986,7 +986,7 @@ public class MXSerializer implements XmlSerializer {
                     }
                     write("&gt;");
                     pos = i + 1;
-                } else if (ch < 32) {
+                } else 
                     // in XML 1.0 only legal character are #x9 | #xA | #xD
                     if (ch == 9 || ch == 10 || ch == 13) {
                         // fallthrough
@@ -999,7 +999,7 @@ public class MXSerializer implements XmlSerializer {
                                 + " is not allowed in output" + getLocation()
                                 + " (text value=" + printable(text) + ")");
                     }
-                }
+            
                 if (seenBracket) {
                     seenBracketBracket = seenBracket = false;
                 }
