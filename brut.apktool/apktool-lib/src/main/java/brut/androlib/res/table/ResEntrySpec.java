@@ -82,8 +82,7 @@ public class ResEntrySpec {
     }
 
     public String getFullName(boolean excludePackage, boolean excludeType) {
-        return (excludePackage ? "" : getPackage().getName() + ":")
-                + (excludeType ? "" : getTypeName() + "/") + mName;
+        return null;
     }
 
     @Override
