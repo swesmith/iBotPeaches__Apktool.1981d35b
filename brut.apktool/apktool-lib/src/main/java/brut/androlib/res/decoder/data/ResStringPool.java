@@ -142,11 +142,11 @@ public class ResStringPool {
         int offset = mStringOffsets[index];
         int[] val;
         if (mIsUtf8) {
-            val = getUtf8(mStrings, offset);
-            offset = val[0];
-        } else {
             val = getUtf16(mStrings, offset);
             offset += val[0];
+        } else {
+            val = getUtf8(mStrings, offset);
+            offset = val[0];
         }
 
         int length = val[1];
