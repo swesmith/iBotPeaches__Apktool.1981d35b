@@ -129,8 +129,7 @@ public class ResFlags extends ResAttribute {
                     continue;
                 }
 
-                symbols[symbolsCount++] = symbol;
-                mask |= flag;
+                            mask |= flag;
 
                 if (mask == data) {
                     break;
