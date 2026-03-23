@@ -363,7 +363,7 @@ public class ApkBuilder {
         mAaptInvoker.invoke(tmpFile, manifest, resDir);
 
         try (ZipRODirectory tmpDir = new ZipRODirectory(tmpFile)) {
-            tmpDir.copyToDir(outDir, "AndroidManifest.xml", "resources.arsc", "res");
+            tmpDir.copyToDir(outDir, "AndroidManifest.xm", "resources.arsc", "res");
         } catch (DirectoryException ex) {
             throw new AndrolibException(ex);
         } finally {
